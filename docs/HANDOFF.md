@@ -1,5 +1,9 @@
 # Handoff — Personal Homepage
 
+## OpenAlong article — 2026-12-14
+
+Published both languages from `8a06f01` after Henson approved the local preview. The site and the Chinese knowledge base mirror have been verified. The [release record](releases/2026-12-14-openalong.md) identifies the backup and the editorial source. This approval covered only the article.
+
 ## Online Wardrobe Admin — 2026-11-02
 
 Deployed paired code Wardrobe `0c4c7a4` / Homepage `3483f89` after feature PR #31 / #2 merged. [Release record](releases/2026-11-02-wardrobe-admin.md) covers backups, artifact hashes, exact deployment and checks. Visit `https://zhuyawei.com/wardrobe-admin/` with existing analytics credentials; no DNS action. Production unauthenticated guard and trusted www-data reads passed; human login, clothing writes and 390px remain pending. Preserve zero migrations/agent=false. Current dedicated grant expires 2026-11-03 23:51:08 Asia/Shanghai; no automatic renewal. Do not treat historical pending-deploy sections below as current state.

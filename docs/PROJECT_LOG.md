@@ -1,5 +1,9 @@
 # Project Log — Personal Homepage
 
+## 2026-12-14 — Published the OpenAlong article
+
+Released the approved bilingual article and updated the feed checks to follow the newest posts. All 157 checks passed and the 102 deployed files matched the build. Verified public URLs, analytics routes and private access controls. The knowledge base mirror and three source links are in `eb9db69`. [Release record](releases/2026-12-14-openalong.md).
+
 ## 2026-11-02 — Wardrobe admin deployed for online acceptance
 
 Feature PRs Wardrobe #31 / Homepage #2 merged, deployed exact `0c4c7a4` / `3483f89` after protected backup and Linux synthetic checks. Existing apex URL path and analytics auth, no DNS or shared-password change, no public static redeploy. Production checks confirmed unauthenticated 401/security headers, trusted Unix/TCP reads, cross-UID denial, active units, schema unchanged and existing public/shared-service integrity. No real clothing writes or photo/provider tests; human acceptance pending. [Release record](releases/2026-11-02-wardrobe-admin.md).
