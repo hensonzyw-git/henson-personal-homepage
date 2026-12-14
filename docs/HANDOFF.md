@@ -2,7 +2,7 @@
 
 ## OpenAlong article — 2026-12-14
 
-Published both languages from `8a06f01` after Henson approved the local preview. The site and the Chinese knowledge base mirror have been verified. The [release record](releases/2026-12-14-openalong.md) identifies the backup and the editorial source. This approval covered only the article.
+The latest bilingual article is `6bfe8a6`, with the earlier September quote as its opening. Henson approved the revision for immediate publication. Both pages and the updated Chinese knowledge base mirror (`99919d9`) have been verified. The [release record](releases/2026-12-14-openalong.md) identifies the backup and the editorial source. This approval covered only the article.
 
 ## Online Wardrobe Admin — 2026-11-02
 

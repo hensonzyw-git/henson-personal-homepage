@@ -2,7 +2,15 @@
 
 Henson reviewed the local preview and approved publication of the [Chinese article](https://zhuyawei.com/blog/openalong/) and its [English translation](https://zhuyawei.com/en/blog/openalong/). The release covers the article and its site checks. The OpenAlong service and private administration code were outside the release.
 
-## Content
+## Revised opening — 2026-12-14
+
+Henson approved immediate publication of the new opening and asked to omit the Grok and Codex anecdote. The article now starts with the September quote about switching agents. The wardrobe example retains the links to the earlier post and project.
+
+- Site `6bfe8a6`, Chinese editorial copy `3cdedb7`, knowledge base `99919d9`. Only the two article pages changed on the site.
+- Both languages passed 1280 px and 390 px preview checks. All 157 acceptance checks passed. Both live pages matched the preview, all 102 static files matched the build and the 52-route analytics manifest matched the local copy. Fourteen public requests returned 200 and five private requests returned 401.
+- The previous release is archived at `/var/backups/zhuyawei-pre-openalong-intro-20261214-6bfe8a65cf3a.tar.gz`, SHA-256 `e598004f2a061f383e7e2a841301ce31aebae41cde8a9655a8fbf29aa81af920`.
+
+## Original release content
 
 - Personal Homepage commit `8a06f01d00a955f4bdb2023486c4443382013081` includes both Markdown sources and the updated route and feed checks.
 - The Chinese title and body reconstruct the approved `openalong.zh.draft.v2.md` byte for byte. The editorial copy is archived in OpenAlong commit `7767335`. The English file retains the preview's `draftTranslation: true` metadata.

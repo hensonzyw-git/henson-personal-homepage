@@ -4,7 +4,7 @@ Last updated: 2026-12-14
 
 ## OpenAlong published — 2026-12-14
 
-[Chinese](https://zhuyawei.com/blog/openalong/) and [English](https://zhuyawei.com/en/blog/openalong/) are live. Both match Henson’s approved preview. The [release record](docs/releases/2026-12-14-openalong.md) covers the content commit, backup, verification and knowledge base sync.
+[Chinese](https://zhuyawei.com/blog/openalong/) and [English](https://zhuyawei.com/en/blog/openalong/) are live. The revised opening quotes Henson’s September post about switching agents. Both live pages match the revised preview from `6bfe8a6`. The [release record](docs/releases/2026-12-14-openalong.md) covers the content commit, backup, verification and knowledge base sync.
 
 ## Current Status
 

@@ -1,5 +1,9 @@
 # Project Log — Personal Homepage
 
+## 2026-12-14 — Revised the OpenAlong opening
+
+Published the new opening in both languages from `6bfe8a6`. The September quote now appears once, and the Grok and Codex anecdote has been removed. Only the two article pages changed in the build. The [release record](releases/2026-12-14-openalong.md) includes both versions.
+
 ## 2026-12-14 — Published the OpenAlong article
 
 Released the approved bilingual article and updated the feed checks to follow the newest posts. All 157 checks passed and the 102 deployed files matched the build. Verified public URLs, analytics routes and private access controls. The knowledge base mirror and three source links are in `eb9db69`. [Release record](releases/2026-12-14-openalong.md).
