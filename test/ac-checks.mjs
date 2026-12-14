@@ -35,6 +35,7 @@ const zhRoutes = [
   'blog/astra-computer-use-everything-use/index.html',
   'blog/meta-muse-personal-workflow-cloud-deploy/index.html',
   'blog/cloud-dev-workflow-agent-platform/index.html',
+  'blog/openalong/index.html',
   'blog/personal-agent-as-my-os/index.html', 'ai/index.html',
   'ai/show-radar/index.html', 'ai/personal-agent/index.html', 'ai/open-wardrobe/index.html', 'contact/index.html',
 ];
@@ -148,6 +149,7 @@ const pairs = [
   ['blog/astra-computer-use-everything-use', 'en/blog/astra-computer-use-everything-use'],
   ['blog/meta-muse-personal-workflow-cloud-deploy', 'en/blog/meta-muse-personal-workflow-cloud-deploy'],
   ['blog/cloud-dev-workflow-agent-platform', 'en/blog/cloud-dev-workflow-agent-platform'],
+  ['blog/openalong', 'en/blog/openalong'],
   ['blog/personal-agent-as-my-os', 'en/blog/personal-agent-as-my-os'],
   ['ai/show-radar', 'en/ai/show-radar'],
   ['blog/personal-agent-open-source', 'en/blog/personal-agent-open-source'],
@@ -170,9 +172,20 @@ const museEn = read(`en/blog/${museKey}/index.html`) || '';
 ok('AC-8 Muse article language switch preserves page',
    museZh.includes(`href="/en/blog/${museKey}"`) && museEn.includes(`href="/blog/${museKey}"`),
    'language switch does not point to the counterpart');
-ok('AC-2 Muse article appears in both home feeds',
-   home.includes(`/blog/${museKey}`) && (read('en/index.html') || '').includes(`/en/blog/${museKey}`),
-   'new article missing from a home feed');
+ok('AC-5 Muse article remains in both blog indexes',
+   blogIdx.includes(`/blog/${museKey}`) && (read('en/blog/index.html') || '').includes(`/en/blog/${museKey}`),
+   'Muse article missing from a blog index');
+// Older posts roll off the three-item home feed as new content is published.
+for (const prefix of ['', 'en/']) {
+  const front = read(`${prefix}index.html`) || '';
+  const index = read(`${prefix}blog/index.html`) || '';
+  const posts = [...index.matchAll(/<a class="post-row" href="([^"]+)"/g)].map(m => m[1]);
+  const rows = front.match(/<(?:a|div)\b[^>]*class="latest-row(?: latest-row-static)?"/g) || [];
+  const featured = rows.map(row => row.match(/href="([^"]*\/blog\/[^"]+)"/)?.[1]).filter(Boolean);
+  ok(`AC-2 home articles match newest blog entries: ${prefix || 'zh'}`,
+     rows.length === 3 && posts.length > 0 && featured.every((href, i) => href === posts[i]),
+     `home articles out of order: ${featured.join(', ')}`);
+}
 ok('GEO llms.txt includes both Muse article URLs',
    llms.includes(`/blog/${museKey}`) && llms.includes(`/en/blog/${museKey}`),
    'Muse article missing from llms.txt');
