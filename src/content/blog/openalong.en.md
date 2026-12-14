@@ -13,9 +13,19 @@ draft: false
 draftTranslation: true
 ---
 
-A while ago, I was paying OpenAI for a subscription and going over to Grok to get it to use that subscription for me.
+Back in September, I wrote this in [a blog post](/en/blog/personal-agent-as-my-os/).
 
-I was building [my online wardrobe](/en/ai/open-wardrobe/) at the time. I’d moved development from Meta Muse to Grok Bot. One bot coordinated the work, another independently reviewed it, and when it came time to write code, I still had it call Codex on a cloud computer, using the quota I’d paid OpenAI for. I explained why I went to all that trouble in [my last post](/en/blog/cloud-dev-workflow-agent-platform/).
+> I can switch agents whenever I need to.
+
+Three months later, I think I was a little too quick to say “whenever.”
+
+My idea was simple. I’d keep my long-term memory in my knowledge base and the context for each project in its Git repository. Every time an agent finished a stage of the work, it would write up a handoff so the next one could pick up where it left off.
+
+That’s worked pretty well for me. I still do it today.
+
+But I’d overlooked something.
+
+**I often want to switch agents halfway through a task.**
 
 ## I’ve switched agents a few more times
 
@@ -31,14 +41,6 @@ I loved using Muse on my phone while traveling over the National Day holiday. It
 
 I’ll probably open Muse again on my next trip. But when development ground to a halt, what I wanted to know was whether I could move the work somewhere else that very evening.
 
-I went back to a piece I wrote in September, [I Suddenly Realized: Coding Agents May Just Be Suppliers to My Personal Agent](/en/blog/personal-agent-as-my-os/). I sounded awfully sure of myself in one line.
-
-> I can switch agents whenever I need to.
-
-Two paragraphs up, I spotted the condition I’d attached to that claim. Every time an agent finished a stage of work, it had to write up a proper handoff.
-
-**The trouble is, I often want to switch halfway through.**
-
 Each time I switch, there are two kinds of things I have to fill the new agent in on. One is about me. How do I like to work with an agent? What format do I want my files in? What should go without saying by now? The other is about the work at hand. Where did we leave off? What have we tried? How did we arrive at this approach?
 
 ## Six months on, is my knowledge base enough?
@@ -51,9 +53,9 @@ I still use that setup. When I later [connected my knowledge base to Muse](/en/b
 
 Gradually, though, I noticed that it was sometimes easier to get an agent to help me review a project I’d finished six months ago than to pick up last night’s conversation. On a finished project, the conclusions have made it into the documentation. On one that’s still in progress, a lot of my thinking hasn’t made it onto the page yet.
 
-Take an example from my last post.
+Take an example from [my last post](/en/blog/cloud-dev-workflow-agent-platform/).
 
-I wanted to send Muse a photo of a piece of clothing, check what it had identified, and confirm that I wanted to add it to my wardrobe. I gave Muse permission to add items. I left out editing and deleting.
+I wanted to send Muse a photo of a piece of clothing, check what it had identified, and confirm that I wanted to add it to [my online wardrobe](/en/ai/open-wardrobe/). I gave Muse permission to add items. I left out editing and deleting.
 
 That was deliberate. The wardrobe service had no way to see which version of the results Muse had shown me or whether I’d tapped Confirm. It had to take Muse’s word for it. If Muse got that wrong, the worst that could happen was an extra item in my wardrobe. I wasn’t ready to let it edit or delete the clothes I’d painstakingly photographed and cataloged one by one on the strength of that same assurance.
 
