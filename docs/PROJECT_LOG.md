@@ -1,5 +1,9 @@
 # Project Log — Personal Homepage
 
+## 2026-12-24 — Published the bilingual AI year in review
+
+Henson approved V7 after local preview. The build generated 55 pages, passed all 162 acceptance checks and was inspected at 1280 px and 390 px. Both live pages match the approved preview. See the [release record](releases/2026-12-24-ai-year-in-review.md).
+
 ## 2026-12-14 — Revised the OpenAlong opening
 
 Published the new opening in both languages from `6bfe8a6`. The September quote now appears once, and the Grok and Codex anecdote has been removed. Only the two article pages changed in the build. The [release record](releases/2026-12-14-openalong.md) includes both versions.

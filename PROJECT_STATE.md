@@ -1,6 +1,10 @@
 # Project State — Personal Homepage
 
-Last updated: 2026-12-14
+Last updated: 2026-12-24
+
+## 2026 AI year in review published — 2026-12-24
+
+The V7 [Chinese article](https://zhuyawei.com/blog/2026-ai-year-in-review/) and [English translation](https://zhuyawei.com/en/blog/2026-ai-year-in-review/) are live. Both match the approved preview from `b4627bc`. The [release record](docs/releases/2026-12-24-ai-year-in-review.md) covers the backup and verification.
 
 ## OpenAlong published — 2026-12-14
 

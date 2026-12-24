@@ -1,5 +1,9 @@
 # Handoff — Personal Homepage
 
+## 2026 AI year in review — 2026-12-24
+
+Henson approved V7 for production in both languages. The bilingual article from `b4627bc` is live and verified. No deployment is pending for this version. See the [release record](releases/2026-12-24-ai-year-in-review.md).
+
 ## OpenAlong article — 2026-12-14
 
 The latest bilingual article is `6bfe8a6`, with the earlier September quote as its opening. Henson approved the revision for immediate publication. Both pages and the updated Chinese knowledge base mirror (`99919d9`) have been verified. The [release record](releases/2026-12-14-openalong.md) identifies the backup and the editorial source. This approval covered only the article.
