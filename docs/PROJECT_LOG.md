@@ -1,5 +1,13 @@
 # Project Log — Personal Homepage
 
+## 2026-12-25 — Published the OpenAlong release history
+
+Henson requested a version-by-version history and asked to include the earliest releases from GitHub. Replaced the initial diary with a bilingual table of changes and UTC dates. Checked the 12 hosted releases against the [official manifest](https://openalong.com/downloads/release.json) and all 13 commits in the public repository through [0.3.11](https://github.com/hensonzyw-git/OpenAlong/commit/f8ea911e98abd708cc9ed78f44cb0215fc114796). The [first public source release](https://github.com/hensonzyw-git/OpenAlong/commit/23bb3ce374684885f8d07255d803a403077f6da1) adds 0.1.0. The 0.2.0 work shipped with 0.3.0. The hosted service released 0.3.7 separately, while its source shipped with 0.3.8. Two commits covered 0.3.6.
+
+Henson found that the short summaries left out important changes. At his request, each language now shows all 48 notes directly in 13 table rows, including access, migration, recovery and verification limits. On phones each row shows the version and date above its notes. The return link clears the sticky navigation.
+
+The build added two pages and one cover. No pages were removed. All 176 checks passed. Verified both home feeds, AI cards, article links and language switching at 320, 390, 860 and 1280 px. Checked all release rows and the return link at those widths and at 600 and 601 px across the mobile layout change. Henson approved the long table after preview. Deployed both pages and verified the public HTML, all static files and the analytics manifest. See the [release record](releases/2026-12-25-openalong-ai.md).
+
 ## 2026-12-24 — Published the bilingual AI year in review
 
 Henson approved V7 after local preview. The build generated 55 pages, passed all 162 acceptance checks and was inspected at 1280 px and 390 px. Both live pages match the approved preview. See the [release record](releases/2026-12-24-ai-year-in-review.md).

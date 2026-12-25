@@ -1,5 +1,11 @@
 # Handoff — Personal Homepage
 
+## OpenAlong release history — 2026-12-25
+
+Henson approved the bilingual long table after preview. The project pages from `9d0afcf` are live and verified. See the [release record](releases/2026-12-25-openalong-ai.md).
+
+For future releases, prepend one table row per version in both [Chinese](../src/content/ai/openalong.zh.md) and [English](../src/content/ai/openalong.en.md). Keep all details visible inside the row. Leave blank lines around the Markdown inside each `<td>` for Astro to render the list. Describe key behavior, user choices and upgrade implications. Use the UTC release date. Keep the initial page date, update the version in `facts` and advance `updated`. Check the [hosted changelog](https://openalong.com/#changelog) and [self-hosted source](https://github.com/hensonzyw-git/OpenAlong) separately. Verify the version in the public commit before linking it. See the [project log](PROJECT_LOG.md) for the early versions.
+
 ## 2026 AI year in review — 2026-12-24
 
 Henson approved V7 for production in both languages. The bilingual article from `b4627bc` is live and verified. No deployment is pending for this version. See the [release record](releases/2026-12-24-ai-year-in-review.md).

@@ -1,6 +1,10 @@
 # Project State — Personal Homepage
 
-Last updated: 2026-12-24
+Last updated: 2026-12-25
+
+## OpenAlong release history published — 2026-12-25
+
+The AI Practice pages at `/ai/openalong/` and `/en/ai/openalong/` cover 13 OpenAlong versions in 48 detailed notes per language. Each table row includes a version, UTC date, full notes and a link to the public commit where available. The December 14 article is unchanged. The local build produced 57 pages and passed 176 checks. Verified the layout in both languages at six widths from 320 to 1280 px. Henson approved the long table after preview. The live pages match the approved build. See the [release record](docs/releases/2026-12-25-openalong-ai.md).
 
 ## 2026 AI year in review published — 2026-12-24
 
