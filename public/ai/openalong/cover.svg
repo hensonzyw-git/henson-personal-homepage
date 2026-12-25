@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">OpenAlong</title>
+  <desc id="desc">The OpenAlong mark above a project timeline that passes between agents.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="1.4" fill="#1F1E1B" opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="300" fill="#E7E3D7"/>
+  <rect width="960" height="300" fill="url(#grid)"/>
+  <g fill="none" stroke="#1F1E1B" stroke-opacity=".16" stroke-width="2">
+    <path d="M0 80h96c64 0 48 80 112 80h544c64 0 48-80 112-80h96"/>
+    <path d="M0 240h128c64 0 48-80 112-80h480c64 0 48 80 112 80h128"/>
+    <path d="M0 160h960" stroke-dasharray="5 7"/>
+  </g>
+  <g transform="translate(251 56) scale(2.1)">
+    <path d="M18 13C9 2-1 18 7 25C16 33 26 7 35 8C47 9 45 31 32 26L27 22" fill="none" stroke="#1F1E1B" stroke-width="5.5" stroke-linecap="round"/>
+    <circle cx="18" cy="13" r="3" fill="#C15F3C"/>
+  </g>
+  <text x="367" y="119" fill="#1F1E1B" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="68" font-weight="600" letter-spacing="-1.8">OpenAlong</text>
+  <g stroke="#C15F3C" fill="#F7F5EF" stroke-width="4">
+    <path d="M0 112h112c64 0 48 48 112 48h128c64 0 48 64 112 64h64c64 0 48-64 112-64h96c64 0 48-48 112-48h112" fill="none"/>
+    <circle cx="256" cy="160" r="9"/>
+    <circle cx="352" cy="160" r="9"/>
+    <circle cx="496" cy="224" r="9"/>
+    <circle cx="640" cy="160" r="9"/>
+    <circle cx="736" cy="160" r="11" fill="#C15F3C"/>
+    <circle cx="736" cy="160" r="21" fill="none" stroke-opacity=".18"/>
+  </g>
+</svg>

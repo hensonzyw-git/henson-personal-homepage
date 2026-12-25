@@ -97,6 +97,25 @@ const screenCols = Math.min((screenImages.length || screens.length) || 1, 4);
   .row-label { font-size: 13px; color: var(--meta); margin-bottom: 5px; }
   .row-text { font-size: 16px; color: var(--body-2); line-height: 1.6; }
   .article-body { margin-top: 30px; }
+  .article-body :global(.release-history tbody th) {
+    width: 1%;
+    white-space: nowrap;
+    font: 700 16px/1.6 var(--mono);
+  }
+  .article-body :global(.release-history time) {
+    display: block;
+    margin-top: 4px;
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--muted);
+  }
+  .article-body :global(.release-history tbody :is(th, td)) { padding: 20px 16px; }
+  .article-body :global(.release-history td) { line-height: 1.7; }
+  .article-body :global(.release-history td > p:first-child) { font-size: 17px; }
+  .article-body :global(.release-history td > :is(p, ul)) { margin-bottom: 10px; }
+  .article-body :global(.release-history td > :last-child),
+  .article-body :global(.release-history li:last-child) { margin-bottom: 0; }
+  .article-body :global(.release-history tbody tr:last-child th) { border-bottom: none; }
   .arch-band { height: 220px; border-radius: 14px; margin-top: 36px; }
   .shot-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 12px; }
   .shot-band { height: 200px; border-radius: 12px; padding: 8px; text-align: center; }
@@ -109,6 +128,15 @@ const screenCols = Math.min((screenImages.length || screens.length) || 1, 4);
   .shot-cap { font-size: 11px; color: var(--meta); text-align: center; margin-top: 8px; }
   @media (max-width: 860px) {
     .article { padding-left: 22px; padding-right: 22px; }
+    /* At 320px the sticky English navigation wraps to four rows. */
+    .article-body :global(.prose h2[id]) { scroll-margin-top: 220px; }
     .shot-grid { grid-template-columns: repeat(2, 1fr) !important; }
+  }
+  @media (max-width: 600px) {
+    /* Keep each version and date together above the notes on narrow screens. */
+    .article-body :global(.release-history thead) { position: absolute; clip-path: inset(50%); }
+    .article-body :global(.release-history tbody :is(th, td)) { display: block; width: auto; padding: 14px; }
+    .article-body :global(.release-history tbody th) { background: var(--band); }
+    .article-body :global(.release-history time) { display: inline; margin-left: 14px; }
   }
 </style>

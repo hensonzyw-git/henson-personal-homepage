@@ -38,7 +38,8 @@ const zhRoutes = [
   'blog/2026-ai-year-in-review/index.html',
   'blog/openalong/index.html',
   'blog/personal-agent-as-my-os/index.html', 'ai/index.html',
-  'ai/show-radar/index.html', 'ai/personal-agent/index.html', 'ai/open-wardrobe/index.html', 'contact/index.html',
+  'ai/show-radar/index.html', 'ai/personal-agent/index.html', 'ai/open-wardrobe/index.html',
+  'ai/openalong/index.html', 'contact/index.html',
 ];
 const enRoutes = zhRoutes.map(r => r === 'index.html' ? 'en/index.html' : 'en/' + r);
 for (const r of [...zhRoutes, ...enRoutes]) ok(`AC-1 route exists: ${r}`, fileExists(r), 'missing in dist');
@@ -123,6 +124,38 @@ ok('GEO sitemap has content-derived lastmod',
 // ---- AC-6: AI module independent, index + >=1 detail ----
 ok('AC-6 AI index exists', fileExists('ai/index.html'), 'no /ai');
 ok('AC-6 >=1 AI detail exists', fileExists('ai/show-radar/index.html'), 'no /ai/[slug]');
+const releaseRows = [];
+for (const prefix of ['', 'en/']) {
+  const index = read(`${prefix}ai/index.html`) || '';
+  const detail = read(`${prefix}ai/openalong/index.html`) || '';
+  const project = `/${prefix}ai/openalong`;
+  const other = prefix ? '/ai/openalong' : '/en/ai/openalong';
+  ok(`AC-6 OpenAlong card and cover: ${prefix || 'zh'}`,
+     index.includes(`href="${project}"`) && index.includes('src="/ai/openalong/cover.svg"')
+     && fileExists('ai/openalong/cover.svg'));
+  ok(`AC-6 OpenAlong log links to the original article and public repository: ${prefix || 'zh'}`,
+     detail.includes(prefix ? 'Release history' : '版本记录') && detail.includes(`href="/${prefix}blog/openalong/"`)
+     && detail.includes('href="https://github.com/hensonzyw-git/OpenAlong"'));
+  ok(`AC-8 OpenAlong language switch stays on the project: ${prefix || 'zh'}`,
+     detail.includes(`href="${other}"`));
+  ok(`GEO OpenAlong project listed in sitemap and llms.txt: ${prefix || 'zh'}`,
+     sitemap.includes(`zhuyawei.com${project}/</loc><lastmod>`) && llms.includes(`zhuyawei.com${project}`));
+  const table = detail.match(/<table class="release-history">[\s\S]*?<tbody>([\s\S]*?)<\/tbody>/)?.[1] || '';
+  const rows = [...table.matchAll(/<tr>([\s\S]*?)<\/tr>/g)].map(([, row]) => {
+    const [version, date] = row.replace(/<[^>]*>/g, ' ').trim().split(/\s+/);
+    const notes = row.match(/<td>([\s\S]*?)<\/td>/)?.[1] || '';
+    return { version, date, count: (notes.match(/<li>/g) || []).length };
+  });
+  ok(`AC-6 OpenAlong notes appear in the release rows: ${prefix || 'zh'}`,
+     rows.every(row => row.count > 0) && rows.reduce((n, row) => n + row.count, 0) >= 48
+     && !table.includes('href="#') && !/<h2[^>]*>\d+\.\d+\.\d+/.test(detail));
+  releaseRows.push(rows);
+}
+ok('AC-6 OpenAlong versions, release dates and note counts agree across languages',
+   releaseRows[0].length >= 13 && releaseRows[0].at(-1).version === '0.1.0'
+   && releaseRows[0].at(-1).date === '2026-12-17'
+   && releaseRows[0].every(row => /^\d+\.\d+\.\d+$/.test(row.version) && /^\d{4}-\d{2}-\d{2}$/.test(row.date))
+   && JSON.stringify(releaseRows[0]) === JSON.stringify(releaseRows[1]));
 
 // ---- AC-2: homepage ----
 const home = read('index.html') || '';
@@ -157,6 +190,7 @@ const pairs = [
   ['blog/personal-agent-open-source', 'en/blog/personal-agent-open-source'],
   ['ai/personal-agent', 'en/ai/personal-agent'],
   ['ai/open-wardrobe', 'en/ai/open-wardrobe'],
+  ['ai/openalong', 'en/ai/openalong'],
 ];
 for (const [zh, en] of pairs)
   ok(`GATE1 zh+en both exist: ${zh}`, fileExists(`${zh}/index.html`) && fileExists(`${en}/index.html`), 'one side missing');

@@ -1,0 +1,215 @@
+---
+key: openalong
+lang: en
+title: OpenAlong
+date: 2026-12-25
+updated: 2026-12-25
+oneLiner: "Switch AI assistants and pick up where you left off. Follow OpenAlong from the first public source release to the latest update."
+tag: Personal platform · Release history
+featured: true
+repo: https://github.com/hensonzyw-git/OpenAlong
+facts: "Hosted version 0.3.11 · In development · Self-hosted source available for noncommercial use"
+did: "I built a platform that lets AI assistants share the preferences, project history and tools I choose to give them."
+how: "Assistants connect over MCP. I manage access to projects, memories and services in the console and can disconnect individual assistants."
+value: "A new assistant can look up the plan I chose, explain why I picked it and compare it with what was delivered."
+cardImage: /ai/openalong/cover.svg
+cardImageMode: cover
+hasDetail: true
+---
+
+## Release history
+
+Dates are in UTC. Version 0.1.0 marks the first public release of the self-hosted source. Later dates follow the [official changelog](https://openalong.com/?lang=en#changelog). Linked version numbers open the corresponding GitHub commits.
+
+<table class="release-history">
+<thead>
+<tr><th scope="col">Version / Date</th><th scope="col">What changed</th></tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/f8ea911e98abd708cc9ed78f44cb0215fc114796">0.3.11</a><time datetime="2026-12-25">2026-12-25</time></th>
+<td>
+
+**Keep reviewed Codex hooks across plugin upgrades**
+
+A change to the main plugin could prompt Codex to ask for another review of all three hooks, even when the hooks were unchanged. They now live in a separate local component.
+
+- **Three checks.** At startup, the first hook identifies the project and checks for updates. The second checks receipts after project tool calls. The third reminds the assistant to check for missing Git commits before it stops. They don’t read the chat or submit project records themselves.
+- **One connection.** The component uses the existing setup without adding a second account connection or duplicating MCP tools. Compatible plugin upgrades keep unchanged hook files and your update preferences.
+- **First migration.** Even with automatic installation enabled, you need to approve the split manually and review the new source in Codex. Changes to scripts, triggers or permissions still need your approval.
+
+</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/fc97a2795e7a63ceb9819c86f8697c87ea17d509">0.3.10</a><time datetime="2026-12-24">2026-12-24</time></th>
+<td>
+
+**One version for the service, plugins and daily rules**
+
+The previous release paired server 0.3.9 with installer 0.3.6 and daily rules 0.3.5. All three could be current, yet it was hard to tell if you’d missed an update. They now share the number 0.3.10.
+
+- Codex and Claude Code check for updates when a session starts. The bundled local connector can also detect a release during ordinary use. An offline device can check again the next time you use it.
+- If you enabled automatic installation, compatible clients can update the plugin and fill in missing managed rules from the same generation. A running connector stages the download and installs it after a clean exit.
+- Diagnostics distinguish what’s installed, what the current session has loaded and what needs a restart or confirmation. Only the version label changed in the fourth generation of rules. Personal instructions stay intact. Other clients follow their own import or refresh steps.
+
+</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/a52ee4d2af5f71bb52465e3af4e16727dfe28634">0.3.9</a><time datetime="2026-12-24">2026-12-24</time></th>
+<td>
+
+**Find a draft and its supporting files by topic**
+
+“Find my last book club recap and the checklist that went with it” gives the assistant a starting point even if you’ve forgotten the filename.
+
+- **Search.** OpenAlong checks titles, filenames and body text in authorized Daily Projects. It recognizes years, topics and common Chinese terms for reviews and summaries. A title match ranks above a passing mention in another document.
+- **Identify the right file.** A delivery can label the main draft, original, annotations, checklist and reference material. A search for an attachment also checks for the main draft. If two titles or branches match, the assistant explains the differences and lets you choose. Upload time alone can’t identify the final copy.
+- **Read-only access.** The connection needs search and read permission. You can leave submission, conversation access and automatic recording off. The fourth generation of daily rules adds instructions for finding past work and requires approval to upgrade.
+
+</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/ab8da3ba602a20b85e0f8795e6a3ced58392ecf4">0.3.8</a><time datetime="2026-12-23">2026-12-23</time></th>
+<td>
+
+**Limit the hosted writing trial to the instance owner**
+
+- Only the owner can enable Daily Projects on the hosted service. Invited members and newly appointed administrators keep their regular projects and invitations without gaining access to the trial.
+- The console, direct page links and tool calls all check eligibility. The owner still has to opt in and grant permissions to individual OAuth connections. Paid processing requires separate consent.
+- This restriction applies to the hosted trial. The self-hosted source now includes the writing features from 0.3.7, and operators can manage access on their own instances.
+
+</td>
+</tr>
+<tr>
+<th scope="row">0.3.7<time datetime="2026-12-23">2026-12-23</time></th>
+<td>
+
+**Continue editing the same draft in another assistant**
+
+A project note can explain a decision. Editing a draft also requires the exact text and a specific version to start from. Daily Projects adds a separate space for that work. It starts off disabled.
+
+- **What gets saved.** With permission, an assistant can submit the full visible conversation and editable text when it delivers a chat response, Markdown file or plain text file. Chats without a deliverable stay out. Drafts stay separate from personal memory. The assistant reads back the saved version to check it. Going offline or closing the window early can interrupt the save.
+- **Editing and recovery.** The next authorized assistant reads the current draft in full. The service rechecks the version at submission so an older session can’t silently overwrite a newer edit. You choose between branches. Restoring an earlier draft creates a new version.
+- **Access.** Search, reading drafts, submitting work and viewing conversations have distinct permissions. Pause submissions or turn the feature off and revoke all Daily Projects grants. The third generation of daily rules needs separate confirmation.
+- **Retention.** Conversations expire 30 days after the first save. Adding messages doesn’t reset the clock. The console can collapse and restore original text. It previews affected messages, drafts and tasks before permanent deletion.
+
+The hosted service opened the personal trial only after 0.3.8 added the access restriction.
+
+</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/1f8e24d0a9f47c3c4f64a0bd718484f3a00fa3c8">0.3.6</a><time datetime="2026-12-22">2026-12-22</time></th>
+<td>
+
+**Compare the saved proposal with the final answer**
+
+Imagine the saved plan says “start on an audio cue” and the final answer says “start on a cue.” The project summary alone can easily hide the missing requirement.
+
+- Supported clients can use a receipt’s record ID to retrieve the original proposal, check the record type and look for corrections. Getting a receipt and verifying the text are separate steps.
+- If a client can see the outgoing draft before delivery, it can show additions and deletions line by line, keep the full answer and flag changes that haven’t been saved. The server can’t see every client’s final reply or guarantee the assistant used every detail.
+- The next assistant reads the record under its own permissions. It separates earlier proposals, confirmed decisions and any new suggestions.
+- The website also added a [bilingual changelog](https://github.com/hensonzyw-git/OpenAlong/commit/c3bc357fdff487d40b21162f535e23ab3bf059f7) under this version. Visitors can see the current release and expand older entries without signing in. The 0.3.4 plugin still works without an update.
+
+</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/2aa8c382dcb6ad1748b4c8a4f31a1c4a3ead2baf">0.3.5</a><time datetime="2026-12-22">2026-12-22</time></th>
+<td>
+
+**Fewer network requests when resuming several projects**
+
+Renewing a connection requires a fresh account and permission check. This release combines queries that previously made separate trips over the network.
+
+- In a local test with simulated network latency, database round trips per identity check fell **from five to two**. Actual wait times depend on the network and client. Intermittent failures under concurrent use still needed investigation.
+- Every renewal checks current permissions. If the identity service is unavailable, the request fails temporarily instead of treating the account as disabled. Revocation and per-request approval still work as before.
+- Only the server changed. The plugin stayed at 0.3.4 and the daily rules at 0.3.2.
+
+</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/4a24b12a2e7635c6bd831d0faf8576fc07ecc58d">0.3.4</a><time datetime="2026-12-21">2026-12-21</time></th>
+<td>
+
+**Preserve quantities, formats and limits in a handoff**
+
+- **Keep the details.** “Deliver three landscape posters and hold publication” specifies a count, orientation, deliverable and restriction. The handoff should keep all four, along with shared constraints, milestones and reasons. The assistant uses the same items in the reply and the project record wherever possible.
+- **Attribute decisions.** The receiving assistant distinguishes an earlier proposal, an approved decision and its own interpretation. When authorship is unclear, it attributes the information to the project record.
+- **Check before resubmitting.** A write may succeed even if the receipt never arrives. The assistant checks the original project and saved text first. If it can’t confirm the outcome, it leaves it unresolved to avoid a duplicate.
+
+</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/56fd736474b2cc9bd929f412f5598fc0ccd2b1d3">0.3.3</a><time datetime="2026-12-21">2026-12-21</time></th>
+<td>
+
+**Resume a project by name without a repository**
+
+- For writing or research, you can say “continue the exhibition catalogue.” A single matching project is enough to retrieve its history. If several match, the assistant asks first. A folder name alone can’t create or reassign a project.
+- The assistant sees recording guidance as it reads the project context. It checks permission to add entries and the automatic recording setting separately from read access.
+- The setup guide explains why a plan might be missing even when the project is readable. It distinguishes missing tool parameters, client approval blocks, service denials and uncertain receipts. A stale tool list is the reason to refresh the existing connection.
+
+</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/2d8e71d45e72bd9974874455a6f27a664709da71">0.3.2</a><time datetime="2026-12-20">2026-12-20</time></th>
+<td>
+
+**Keep proposals from conversations without code changes**
+
+- The assistant checks the proposal before delivering it, even if the discussion changed no files and produced no commit. With automatic recording enabled and permission to add entries, it records the version, topic, scope and proposal status.
+- When you change or reject a proposal, the assistant preserves the original and adds the change and any known reason. A suggestion stays a suggestion until approved.
+- During handoff, the assistant searches earlier entries by topic and keyword, checks corrections and flags gaps. It confirms a save only after receiving a successful receipt and record ID for the right project. If you declined recording, the assistant won’t submit it in a later session.
+- Existing users preview and approve the second generation of daily rules. Older connections missing write parameters can still read. Refresh the tools in the original app and verify them in a new session.
+
+</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/1c2a313fa65644e7709bdb8e4be43ed0f245c98e">0.3.1</a><time datetime="2026-12-19">2026-12-19</time></th>
+<td>
+
+**One setup prompt for six clients**
+
+- Codex, Claude Code, Antigravity, Grok Build, Grok Bot and Muse share [one setup prompt](https://openalong.com/install?lang=en). Installation, switching clients, upgrades and adding rules affect only the client where you send it.
+- Codex and Claude Code can use local plugins. Other clients use their own rules, private skills or connector instructions. You can reuse an existing connection or connect without adding daily rules.
+- Daily rules tell the assistant when to look up preferences and how to match a project. You can preview the changes before letting OpenAlong manage those rules. Plugin-only upgrades preserve personal instructions. Automatic preference saving and project recording have separate switches, both off for new accounts.
+- The read-only setup check distinguishes a missing connection, expired login, missing permissions, an empty account and read-only access.
+
+</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/9c49c17129568b3a9f4f94aafdf3e55f8c11ba8a">0.3.0</a><time datetime="2026-12-18">2026-12-18</time></th>
+<td>
+
+**Manage plugin updates and protect stored data**
+
+Version management and plugin updates were originally planned for 0.2.0. They shipped with data protection in 0.3.0. There was no separate 0.2.0 release.
+
+- **Version checks.** A signed release manifest identifies the update source. Diagnostics distinguish the plugin installed on the computer from the version the current session loaded.
+- **Upgrade controls.** Codex and Claude Code default to reminders. Each client can opt into automatic installation of compatible updates. New permissions and hook changes still require confirmation. Plugin 0.1.0 needs a one-time manual upgrade from the original instance.
+- **Encryption and migration.** OpenAlong encrypts stored memories and project records separately for each account and decrypts them for authorized requests. Older self-hosted installations need to pause writes and verify recovery material before migration.
+- **Backup and recovery.** Recovery checks for corrections, deletions and revoked permissions made after the backup. If it can’t establish the latest state, it stops before an old copy can undo those changes.
+- **Troubleshooting.** Look up a diagnostic summary by request ID and choose which fields to share. Delegated troubleshooting and privileged maintenance leave an audit trail.
+
+</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/23bb3ce374684885f8d07255d803a403077f6da1">0.1.0</a><time datetime="2026-12-17">2026-12-17</time></th>
+<td>
+
+**First public release of the self-hosted source**
+
+The first release brought personal memory, project history and external tools together behind a single MCP connection. For example, one assistant can record a book club’s shortlist and another can help pick a book with read-only access to just that project.
+
+- **Personal memory.** Search and correct preferences by topic, import or export them and view earlier versions. During import, you can merge duplicates and review conflicts. “Keep replies brief” and “include every step in tutorials” can coexist as preferences for different situations.
+- **Ongoing review.** Choose a collection for weekly checks of unresolved differences using rules alone. Model-assisted review of similar or conflicting preferences requires a separate choice of content and spending limits. Sensitive entries don’t inherit collection permissions.
+- **Project history.** Goals, confirmed decisions and recent work appear separately, alongside earlier attempts, the reasons behind choices and next steps. With confirmation, one project can span multiple repositories. Codex and Claude Code plugins can flag Git commits worth checking for missing records.
+- **Accounts and connections.** With shared permissions enabled, current and future assistants use the account’s access settings. You can disconnect one without affecting the others. Self-hosted personal mode also supports individual client settings.
+- **Tools and tasks.** Add your own MCP services and choose the tools available for queries. Each external service still requires its own authorization. For services that support write requests, the assistant proposes an action, you approve sending it and then confirm execution with the service. The console shows progress and receipts. A read-only book selection example is included.
+- **Self-hosting.** Personal mode runs on macOS or Linux without a cloud account or model API key. The repository also covers server deployment, backups, multi-user invitations and OAuth. The source is available for noncommercial use.
+
+</td>
+</tr>
+</tbody>
+</table>
+
+[Why I built OpenAlong](/en/blog/openalong/) · [Back to release history](#release-history)
