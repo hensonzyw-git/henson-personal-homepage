@@ -8,7 +8,7 @@ oneLiner: "换个 AI 助手，接着做手头的事。从首次公开自部署�
 tag: 个人开放平台 · 版本记录
 featured: true
 repo: https://github.com/hensonzyw-git/OpenAlong
-facts: "官方版 0.3.11 · 持续开发中 · 自部署版源码已公开，限非商业使用"
+facts: "官方版 0.3.12 · 持续开发中 · 自部署版源码已公开，限非商业使用"
 did: "做了一个个人开放平台，让不同的 AI 助手共用我授权的偏好、项目记录和工具。"
 how: "助手通过 MCP 接入。我在控制台管理项目、记忆和服务的读写权限，也可以单独断开某个助手。"
 value: "换个助手，可以查到上次选了哪套方案、为什么选它，再对照最后交付的内容看哪里变了。"
@@ -26,6 +26,20 @@ hasDetail: true
 <tr><th scope="col">版本 · 发布日</th><th scope="col">更新内容</th></tr>
 </thead>
 <tbody>
+<tr>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/96abf255424ce25b0f6c0dba03803ac2f568e233">0.3.12</a><time datetime="2026-12-25">2026-12-25</time></th>
+<td>
+
+**Codex 按连接核对项目回执**
+
+在 Codex 里换用独立连接后，助手也能根据 OpenAlong 返回的回执，确认刚才的项目进展是否已保存。
+
+- **换连接，重新查权限。** 哪怕会话和代码仓库都没变，助手也要通过新连接核对仓库对应的项目，确认能否追加记录。
+- **一条回执只认一个连接。** 比如，旧连接成功记录了方案，新连接却没能保存实施结果。旧回执不能证明实施结果也存好了。Hook 会提醒助手核对，不会自行补交。
+- **这次要手动升级。** Hook 现在也会检查独立连接的项目操作。即使已开启自动更新，也要手动升级到 0.3.12，再到 Codex 里重新审阅 Hook。以后的兼容更新仍按原设置安装。
+
+</td>
+</tr>
 <tr>
 <th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/f8ea911e98abd708cc9ed78f44cb0215fc114796">0.3.11</a><time datetime="2026-12-25">2026-12-25</time></th>
 <td>

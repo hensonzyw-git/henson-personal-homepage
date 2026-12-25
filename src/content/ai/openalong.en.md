@@ -8,7 +8,7 @@ oneLiner: "Switch AI assistants and pick up where you left off. Follow OpenAlong
 tag: Personal platform · Release history
 featured: true
 repo: https://github.com/hensonzyw-git/OpenAlong
-facts: "Hosted version 0.3.11 · In development · Self-hosted source available for noncommercial use"
+facts: "Hosted version 0.3.12 · In development · Self-hosted source available for noncommercial use"
 did: "I built a platform that lets AI assistants share the preferences, project history and tools I choose to give them."
 how: "Assistants connect over MCP. I manage access to projects, memories and services in the console and can disconnect individual assistants."
 value: "A new assistant can look up the plan I chose, explain why I picked it and compare it with what was delivered."
@@ -26,6 +26,20 @@ Dates are in UTC. Version 0.1.0 marks the first public release of the self-hoste
 <tr><th scope="col">Version / Date</th><th scope="col">What changed</th></tr>
 </thead>
 <tbody>
+<tr>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/96abf255424ce25b0f6c0dba03803ac2f568e233">0.3.12</a><time datetime="2026-12-25">2026-12-25</time></th>
+<td>
+
+**Codex checks project receipts for each connection**
+
+When you switch to a standalone OpenAlong connection in Codex, the assistant can now use the receipt from OpenAlong to confirm that your latest project update was saved.
+
+- **Switching connections.** Even in the same session and repository, the assistant checks which project the new connection can access and whether it can add records.
+- **Separate receipts.** Say the old connection saved a plan, but the new one failed to save the results. The receipt for the plan can’t count as proof that the results were saved. The hook reminds the assistant to check without resubmitting anything.
+- **Manual upgrade required.** The hooks now check project activity on the standalone connection, too. Even with automatic updates enabled, you need to install 0.3.12 manually and review the hooks again in Codex. Future compatible updates still follow your existing settings.
+
+</td>
+</tr>
 <tr>
 <th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/f8ea911e98abd708cc9ed78f44cb0215fc114796">0.3.11</a><time datetime="2026-12-25">2026-12-25</time></th>
 <td>
