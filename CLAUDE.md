@@ -59,6 +59,10 @@ mirror from scratch each run; never hand-edit the mirror). It runs automatically
 (default `/Users/admin/henson-knowledge-base`) and skips silently if the KB isn't present, so
 commits never break on a machine/CI without it.
 
+### OpenAlong release history
+
+For every official OpenAlong version, including patches, update both AI Practice project pages in the same release cycle. Follow [D18](docs/DECISIONS.md#d18--openalong-release-history) and the [handoff](docs/HANDOFF.md#openalong-release-history--2026-12-25). Apply the publication gate below and check both live pages before reporting the sync as complete.
+
 ### Publication gate
 
 For every new or materially revised public article, the required order is:

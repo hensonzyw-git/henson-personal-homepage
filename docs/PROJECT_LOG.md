@@ -1,5 +1,9 @@
 # Project Log — Personal Homepage
 
+## 2026-12-25 — Synced OpenAlong 0.3.12
+
+Added the new version and three notes in each language. They explain how Codex checks project permissions and receipts on each connection and why this update requires manual installation and another hook review. Henson authorized deployment after preview and made the sync part of every future OpenAlong release. Both live pages match the approved build. See [D18](DECISIONS.md#d18--openalong-release-history) and [deployment checks](releases/2026-12-25-openalong-ai.md#version-0312).
+
 ## 2026-12-25 — Published the OpenAlong release history
 
 Henson requested a version-by-version history and asked to include the earliest releases from GitHub. Replaced the initial diary with a bilingual table of changes and UTC dates. Checked the 12 hosted releases against the [official manifest](https://openalong.com/downloads/release.json) and all 13 commits in the public repository through [0.3.11](https://github.com/hensonzyw-git/OpenAlong/commit/f8ea911e98abd708cc9ed78f44cb0215fc114796). The [first public source release](https://github.com/hensonzyw-git/OpenAlong/commit/23bb3ce374684885f8d07255d803a403077f6da1) adds 0.1.0. The 0.2.0 work shipped with 0.3.0. The hosted service released 0.3.7 separately, while its source shipped with 0.3.8. Two commits covered 0.3.6.
