@@ -1,5 +1,11 @@
 # Handoff — Personal Homepage
 
+## OpenAlong 0.5.0 site preview
+
+The Chinese and English pages reflect OpenAlong’s signed release 14, version 0.5.0, issued on 2026-12-26 at 15:12:25 UTC. They passed [local checks](PROJECT_LOG.md#2026-12-26--previewed-the-openalong-050-site-update). Leave the version unlinked until a matching public source commit is verified. The owner still needs to review Hook 1.0.2 and authorize sync. Cross-device adoption remains unverified.
+
+Repeat the bilingual preview after any changes. Report the result and obtain Henson’s separate approval for this site deployment under [D12](DECISIONS.md#d12--production-deployment-requires-explicit-release-authorization). Both live pages still need verification under [D18](DECISIONS.md#d18--openalong-release-history). The 0.5.0 site update remains local.
+
 ## OpenAlong release history — 2026-12-25
 
 The [0.3.12 update](releases/2026-12-25-openalong-ai.md#version-0312) from `ee0322d` is live in both languages. [D18](DECISIONS.md#d18--openalong-release-history) requires this sync for every official version, including patches. Keep deployment approval and public verification separate from the product release.

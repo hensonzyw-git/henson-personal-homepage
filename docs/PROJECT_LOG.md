@@ -1,5 +1,9 @@
 # Project Log — Personal Homepage
 
+## 2026-12-26 — Previewed the OpenAlong 0.5.0 site update
+
+The bilingual pages reflect the signed December 26 UTC release and describe the owner-only trial. Local build from site baseline `9d4cc6f` produced 57 pages and passed 176 of 176 checks. Both languages showed 15 versions and 54 notes without horizontal overflow in Chrome at 320, 390, 600, 601, 860 and 1280 px. Site deployment awaits separate approval.
+
 ## 2026-12-25 — Synced OpenAlong 0.3.12
 
 Added the new version and three notes in each language. They explain how Codex checks project permissions and receipts on each connection and why this update requires manual installation and another hook review. Henson authorized deployment after preview and made the sync part of every future OpenAlong release. Both live pages match the approved build. See [D18](DECISIONS.md#d18--openalong-release-history) and [deployment checks](releases/2026-12-25-openalong-ai.md#version-0312).

@@ -1,6 +1,10 @@
 # Project State — Personal Homepage
 
-Last updated: 2026-12-25
+Last updated: 2026-12-26
+
+## OpenAlong 0.5.0 · Site preview pending approval
+
+OpenAlong issued signed release 0.5.0 on December 26 UTC. Both AI Practice pages passed local preview checks. The personal site update still needs separate approval and live verification. See the [handoff](docs/HANDOFF.md#openalong-050-site-preview).
 
 ## OpenAlong release history published — 2026-12-25
 

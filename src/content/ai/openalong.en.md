@@ -3,12 +3,12 @@ key: openalong
 lang: en
 title: OpenAlong
 date: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 oneLiner: "Switch AI assistants and pick up where you left off. Follow OpenAlong from the first public source release to the latest update."
 tag: Personal platform · Release history
 featured: true
 repo: https://github.com/hensonzyw-git/OpenAlong
-facts: "Hosted version 0.3.12 · In development · Self-hosted source available for noncommercial use"
+facts: "Hosted version 0.5.0 · In development · Separate self-hosted releases for noncommercial use"
 did: "I built a platform that lets AI assistants share the preferences, project history and tools I choose to give them."
 how: "Assistants connect over MCP. I manage access to projects, memories and services in the console and can disconnect individual assistants."
 value: "A new assistant can look up the plan I chose, explain why I picked it and compare it with what was delivered."
@@ -26,6 +26,20 @@ Dates are in UTC. Version 0.1.0 marks the first public release of the self-hoste
 <tr><th scope="col">Version / Date</th><th scope="col">What changed</th></tr>
 </thead>
 <tbody>
+<tr>
+<th scope="row">0.5.0<time datetime="2026-12-26">2026-12-26</time></th>
+<td>
+
+**Sync personal rules in Codex for Mac**
+
+In 0.5.0, only the OpenAlong instance owner can try rule sync. For example, I might ask Codex to start each financial analysis by stating the reporting period and currency. I can keep that rule on one Mac or approve sharing it across my account.
+
+- **Authorize each device.** On the same account, I can let a device receive rules only or also propose changes for publication. When I approve sharing, the rule covers all compatible Codex devices I authorize for sync, now or in the future.
+- **Check automatically, apply by choice.** Codex checks for updates as soon as I enable sync and before work begins in each new session. It shows what would change in the local file. Choosing Apply writes the change. Choosing Later keeps the original text.
+- **Update the existing OpenAlong plugin.** The reminder at the start of a session has changed. Even with automatic updates enabled, install this update manually and review Hook 1.0.2 again in Codex. Sync stays off until you enable it.
+
+</td>
+</tr>
 <tr>
 <th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/96abf255424ce25b0f6c0dba03803ac2f568e233">0.3.12</a><time datetime="2026-12-25">2026-12-25</time></th>
 <td>

@@ -3,12 +3,12 @@ key: openalong
 lang: zh
 title: OpenAlong
 date: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 oneLiner: "换个 AI 助手，接着做手头的事。从首次公开自部署源码开始，逐版记录 OpenAlong 做了什么、何时发布。"
 tag: 个人开放平台 · 版本记录
 featured: true
 repo: https://github.com/hensonzyw-git/OpenAlong
-facts: "官方版 0.3.12 · 持续开发中 · 自部署版源码已公开，限非商业使用"
+facts: "官方版 0.5.0 · 持续开发中 · 自部署版单独发布，限非商业使用"
 did: "做了一个个人开放平台，让不同的 AI 助手共用我授权的偏好、项目记录和工具。"
 how: "助手通过 MCP 接入。我在控制台管理项目、记忆和服务的读写权限，也可以单独断开某个助手。"
 value: "换个助手，可以查到上次选了哪套方案、为什么选它，再对照最后交付的内容看哪里变了。"
@@ -26,6 +26,20 @@ hasDetail: true
 <tr><th scope="col">版本 · 发布日</th><th scope="col">更新内容</th></tr>
 </thead>
 <tbody>
+<tr>
+<th scope="row">0.5.0<time datetime="2026-12-26">2026-12-26</time></th>
+<td>
+
+**在 Mac 版 Codex 里同步个人行为规则**
+
+0.5.0 的规则同步仅限 OpenAlong 实例所有者试用。比如，我希望 Codex 每次分析报表时都先写清期间和币种。我可以把这条要求留在本机，也可以确认后分享给同一账号下的其他设备。
+
+- **每台设备单独授权。** 在同一账号下，可以让一台设备仅接收规则，也可以允许它发起发布。确认共享时，范围包括这个账号现在和以后授权同步的所有兼容 Codex 设备。
+- **自动查版，确认后再改。** 启用时立即检查，之后在新会话开始工作前自动查版。有更新就显示本机文件将改动的内容。点「应用」才写入，选「稍后」保留原文。
+- **沿用 OpenAlong 插件。** 这次更新改了会话开始时的提醒。即使已开启自动更新，也要手动升级现有插件，再到 Codex 里重新审阅 Hook 1.0.2。升级不会自动开启规则同步。
+
+</td>
+</tr>
 <tr>
 <th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/96abf255424ce25b0f6c0dba03803ac2f568e233">0.3.12</a><time datetime="2026-12-25">2026-12-25</time></th>
 <td>
