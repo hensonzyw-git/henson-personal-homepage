@@ -1,10 +1,10 @@
 # Handoff — Personal Homepage
 
-## OpenAlong 0.5.0 site preview
+## OpenAlong 0.5.0 published — 2026-12-28
 
-The December 28 local revision builds on the prior preview at `610825c`. Both pages show the hosted 0.5.0 release from December 26 UTC and point to GitHub for separate public source releases. The 0.5.0 row links to the [verified public source](https://github.com/hensonzyw-git/OpenAlong/commit/667ac6a4d88aed9a7a6971f0af77d006ad558fee). The single 0.5.0 row separates the December 26 package from later hosted updates. It covers the rule preview, recovery, hook review, memory usage, connection management, read-only GitHub and Feishu trials, installation, approvals and permission limits. The current setup guide uses the same account plugin for ChatGPT and Codex. Applying a personal rule on a second Mac in the first session remains unverified. The [latest checks](PROJECT_LOG.md#2026-12-28--revised-the-openalong-preview) cover the local preview only. Both live project pages still show 0.3.12.
+Henson approved the revised project pages, including the verified source link, for deployment after the final checks. Site commit `c956507` is live. Both languages show 15 releases and 61 notes. The 0.5.0 row separates five changes in the December 26 release from five subsequent hosted updates. The read-only GitHub and Feishu trials remain limited to the owner. The page explicitly records the remaining cross-device test. See the [release record](releases/2026-12-28-openalong-ai.md).
 
-Henson approved the reviewed bilingual OpenAlong update for push and deployment after final checks under [D12](DECISIONS.md#d12--production-deployment-requires-explicit-release-authorization). Only these project pages and their release records are in scope. The linked build passed all 176 checks and both previews at six widths. Compare the live baseline, back up the site and route manifest and verify both public pages under [D18](DECISIONS.md#d18--openalong-release-history) after deployment. Deployment and public checks are pending.
+No site deployment remains pending for this version. The optional knowledge base mirror did not run because the configured directory was unavailable. Check the mirror location before a future sync. The [D18 process](DECISIONS.md#d18--openalong-release-history) below applies to future releases.
 
 ## OpenAlong release history — 2026-12-25
 

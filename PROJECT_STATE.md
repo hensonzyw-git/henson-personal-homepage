@@ -2,9 +2,9 @@
 
 Last updated: 2026-12-28
 
-## OpenAlong 0.5.0 · Revised bilingual preview
+## OpenAlong 0.5.0 published — 2026-12-28
 
-The [revised preview](docs/HANDOFF.md#openalong-050-site-preview) lists the hosted release and directs readers to GitHub for separate public source releases. It covers the December 26 release, later updates on the same version, owner-only GitHub and Feishu trials, and the limits of personal rule sync. Both live pages still show 0.3.12. Henson approved the site push and deployment after final checks. The public source commit has been verified. The linked preview passed. Deployment and live verification are pending.
+The [Chinese](https://zhuyawei.com/ai/openalong/) and [English](https://zhuyawei.com/en/ai/openalong/) project pages are live at site commit `c956507`. They distinguish the December 26 UTC release from subsequent hosted updates and link to the verified public source. Both pages match the final preview, including all 14 previous rows. See the [release record](docs/releases/2026-12-28-openalong-ai.md). The local knowledge base mirror was skipped because its configured directory was absent.
 
 ## OpenAlong release history published — 2026-12-25
 

@@ -1,5 +1,9 @@
 # Project Log — Personal Homepage
 
+## 2026-12-28 — Published the OpenAlong 0.5.0 project pages
+
+After Henson approved the bilingual update, the linked preview passed the final checks. Pushed the original preview and the revised content through `c956507`. Verified the backup before deployment and compared all 107 static files and the 56-route manifest afterward. Both live project pages match the final preview. The local mirror hook skipped the unavailable knowledge base directory. See the [release record](releases/2026-12-28-openalong-ai.md).
+
 ## 2026-12-28 — Revised the OpenAlong preview
 
 Updated both AI Practice pages from the 0.5.0 preview. The pages point to GitHub for the independently published source and distinguish the current setup instructions from the December 26 package update, explain what the two clients can share, and retain the cross-device limitation. Checked the hosted manifest, setup page, public source version and both existing live project pages. Local build produced 57 pages. All 176 acceptance checks passed. Following feedback on the first preview, the 0.5.0 row now distinguishes five original changes from five subsequent hosted updates. Chrome rendered 15 releases and 61 notes in each language at 320, 390, 600, 601, 860 and 1280 px without horizontal overflow. Both plain and linked version labels fit at every width. The first layout test used a temporary link. The [public commit](https://github.com/hensonzyw-git/OpenAlong/commit/667ac6a4d88aed9a7a6971f0af77d006ad558fee) now declares 0.5.0 and is linked from the new row in both languages. Henson approved the push and site deployment after final verification. This approval covers the reviewed OpenAlong project update and a verified public source link. The linked preview passed all 176 checks at the same six widths. Removing the new source link leaves both pages byte-for-byte identical to the reviewed preview and preserves all 14 previous rows.
