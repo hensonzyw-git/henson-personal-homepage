@@ -8,7 +8,7 @@ oneLiner: "Switch AI assistants and pick up where you left off. Follow OpenAlong
 tag: Personal platform · Release history
 featured: true
 repo: https://github.com/hensonzyw-git/OpenAlong
-facts: "Hosted version 0.5.0 · Self-hosted source is for noncommercial use and ships separately on GitHub"
+facts: "Hosted version 0.5.1 · Self-hosted source is for noncommercial use and ships separately on GitHub"
 did: "I built a platform that lets AI assistants share the preferences, project history and tools I choose to give them."
 how: "Assistants connect over MCP. I manage access to projects, memories and services in the console and can disconnect individual assistants."
 value: "A new assistant can look up the plan I chose, explain why I picked it and compare it with what was delivered."
@@ -18,6 +18,8 @@ hasDetail: true
 ---
 
 ## Recent progress
+
+In 0.5.1, I separated asking for access from granting it. Suppose an assistant can read a project and I ask it to record a decision. On a compatible client it can request the missing permission through the existing plugin. It can add the entry only after I approve it on the OAuth page. I verified the write and readback locally. I still need to test the full flow in ChatGPT on the web and Codex for Mac.
 
 On the same Mac, I asked Codex and ChatGPT on the web to look up the same GitHub issue. I then asked each assistant to find a Feishu document and read a specific paragraph. I didn’t have to authorize either service again when I switched assistants. For now, I’m the only person testing these two read-only connections on the hosted service.
 
@@ -32,6 +34,16 @@ Dates are in UTC. Version 0.1.0 marks the first public release of the self-hoste
 <tr><th scope="col">Version / Date</th><th scope="col">What changed</th></tr>
 </thead>
 <tbody>
+<tr>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/5a65f246ba634e41cfb0000a21e6999665e82aa6">0.5.1</a><time datetime="2026-12-28">2026-12-28</time></th>
+<td>
+
+- **Request access as needed.** Choose permissions when you first connect. A compatible client can request more through the same plugin later. Declining leaves current access in place.
+- **Revoke one permission at a time.** Revoking a permission in the console affects every client sharing that connection. Other connections keep their permissions. If you revoke memory access while a project write request is pending, approving the write will not restore memory access.
+- **Upgrade.** The hosted service has been updated. Existing connections gain no new access automatically. For self-hosting, back up first and upgrade the service and maintenance jobs together. The independent Hook stays at 1.0.2.
+
+</td>
+</tr>
 <tr>
 <th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/667ac6a4d88aed9a7a6971f0af77d006ad558fee">0.5.0</a><time datetime="2026-12-26">2026-12-26</time></th>
 <td>

@@ -8,7 +8,7 @@ oneLiner: "换个 AI 助手，接着做手头的事。从首次公开自部署�
 tag: 个人开放平台 · 版本记录
 featured: true
 repo: https://github.com/hensonzyw-git/OpenAlong
-facts: "官方版 0.5.0 · 自部署源码限非商业使用，独立发布进度以 GitHub 为准"
+facts: "官方版 0.5.1 · 自部署源码限非商业使用，独立发布进度以 GitHub 为准"
 did: "做了一个个人开放平台，让不同的 AI 助手共用我授权的偏好、项目记录和工具。"
 how: "助手通过 MCP 接入。我在控制台管理项目、记忆和服务的读写权限，也可以单独断开某个助手。"
 value: "换个助手，可以查到上次选了哪套方案、为什么选它，再对照最后交付的内容看哪里变了。"
@@ -18,6 +18,8 @@ hasDetail: true
 ---
 
 ## 最近的进展
+
+0.5.1 里，我把申请权限和同意授权分开了。比如，助手已经能读项目，我再让它记一条结论。兼容的客户端可以通过原插件申请缺少的权限，只有我在 OAuth 网页同意，原连接才能追加记录。我在本地验证了写入和读回，ChatGPT 网页版与 Codex Mac 上的完整流程还要分别实测。
 
 我在同一台 Mac 上试了两件事。先用 Codex 和 ChatGPT 网页版分别查同一条 GitHub Issue，再让两个助手各自找到同一份飞书文档，读出指定的段落。换助手时，我没有再给 GitHub 或飞书授权。这两项只读连接目前只在官方实例上供我试用。
 
@@ -32,6 +34,16 @@ hasDetail: true
 <tr><th scope="col">版本 · 发布日</th><th scope="col">更新内容</th></tr>
 </thead>
 <tbody>
+<tr>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/5a65f246ba634e41cfb0000a21e6999665e82aa6">0.5.1</a><time datetime="2026-12-28">2026-12-28</time></th>
+<td>
+
+- **按需授权。** 首次连接时可以选择权限。之后，兼容的客户端可通过原插件申请缺少的权限。拒绝申请不会影响现有授权。
+- **单独撤回。** 在控制台撤掉一项权限，共用这条连接的客户端都会失去它，其他连接不受影响。比如申请项目写入期间撤回记忆读取，同意写入后，助手依然不能读记忆。
+- **升级。** 官方服务已更新，旧连接不会自动多拿权限。自部署请先备份，再一起升级服务和维护任务。独立 Hook 仍为 1.0.2。
+
+</td>
+</tr>
 <tr>
 <th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/667ac6a4d88aed9a7a6971f0af77d006ad558fee">0.5.0</a><time datetime="2026-12-26">2026-12-26</time></th>
 <td>
