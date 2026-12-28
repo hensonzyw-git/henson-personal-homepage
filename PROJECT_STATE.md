@@ -2,6 +2,10 @@
 
 Last updated: 2026-12-28
 
+## OpenAlong 0.5.1 published — 2026-12-28
+
+The [Chinese](https://zhuyawei.com/ai/openalong/) and [English](https://zhuyawei.com/en/ai/openalong/) pages at site commit `b31a292` describe selective grants, revocation and upgrades. Both link to the [verified 0.5.1 source](https://github.com/hensonzyw-git/OpenAlong/commit/5a65f246ba634e41cfb0000a21e6999665e82aa6). The live pages match the preview. See the [release record](docs/releases/2026-12-28-openalong-051.md).
+
 ## OpenAlong 0.5.0 published — 2026-12-28
 
 The [Chinese](https://zhuyawei.com/ai/openalong/) and [English](https://zhuyawei.com/en/ai/openalong/) project pages are live at site commit `c956507`. They distinguish the December 26 UTC release from subsequent hosted updates and link to the verified public source. Both pages match the final preview, including all 14 previous rows. See the [release record](docs/releases/2026-12-28-openalong-ai.md). The local knowledge base mirror was skipped because its configured directory was absent.

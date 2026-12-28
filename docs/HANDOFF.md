@@ -1,5 +1,9 @@
 # Handoff — Personal Homepage
 
+## OpenAlong 0.5.1 published — 2026-12-28
+
+The [0.5.1 update](releases/2026-12-28-openalong-051.md) is live in both languages. Each page contains 16 versions, 15 linked releases and 64 notes. Keep the release dates in UTC and the original page date unchanged. Future releases follow D18 and need their own deployment approval. The local knowledge base mirror remains unavailable at the configured location.
+
 ## OpenAlong 0.5.0 published — 2026-12-28
 
 Henson approved the revised project pages, including the verified source link, for deployment after the final checks. Site commit `c956507` is live. Both languages show 15 releases and 61 notes. The 0.5.0 row separates five changes in the December 26 release from five subsequent hosted updates. The read-only GitHub and Feishu trials remain limited to the owner. The page explicitly records the remaining cross-device test. See the [release record](releases/2026-12-28-openalong-ai.md).

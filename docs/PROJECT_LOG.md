@@ -1,5 +1,9 @@
 # Project Log — Personal Homepage
 
+## 2026-12-28 — Published OpenAlong 0.5.1
+
+After Henson approved the preview, we verified the public source, added both links, checked both layouts again and deployed site commit `b31a292`. Only two pages changed. Both match their [release preview](releases/2026-12-28-openalong-051.md) byte for byte.
+
 ## 2026-12-28 — Published the OpenAlong 0.5.0 project pages
 
 After Henson approved the bilingual update, the linked preview passed the final checks. Pushed the original preview and the revised content through `c956507`. Verified the backup before deployment and compared all 107 static files and the 56-route manifest afterward. Both live project pages match the final preview. The local mirror hook skipped the unavailable knowledge base directory. See the [release record](releases/2026-12-28-openalong-ai.md).
