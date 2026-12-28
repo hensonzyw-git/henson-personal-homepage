@@ -2,9 +2,9 @@
 
 ## OpenAlong 0.5.0 site preview
 
-The Chinese and English pages reflect OpenAlong’s signed release 14, version 0.5.0, issued on 2026-12-26 at 15:12:25 UTC. They passed [local checks](PROJECT_LOG.md#2026-12-26--previewed-the-openalong-050-site-update). Leave the version unlinked until a matching public source commit is verified. The owner still needs to review Hook 1.0.2 and authorize sync. Cross-device adoption remains unverified.
+The December 28 local revision builds on the prior preview at `610825c`. Both pages show the hosted 0.5.0 release from December 26 UTC and point to GitHub for separate public source releases. The 0.5.0 row links to the [verified public source](https://github.com/hensonzyw-git/OpenAlong/commit/667ac6a4d88aed9a7a6971f0af77d006ad558fee). The single 0.5.0 row separates the December 26 package from later hosted updates. It covers the rule preview, recovery, hook review, memory usage, connection management, read-only GitHub and Feishu trials, installation, approvals and permission limits. The current setup guide uses the same account plugin for ChatGPT and Codex. Applying a personal rule on a second Mac in the first session remains unverified. The [latest checks](PROJECT_LOG.md#2026-12-28--revised-the-openalong-preview) cover the local preview only. Both live project pages still show 0.3.12.
 
-Repeat the bilingual preview after any changes. Report the result and obtain Henson’s separate approval for this site deployment under [D12](DECISIONS.md#d12--production-deployment-requires-explicit-release-authorization). Both live pages still need verification under [D18](DECISIONS.md#d18--openalong-release-history). The 0.5.0 site update remains local.
+Henson approved the reviewed bilingual OpenAlong update for push and deployment after final checks under [D12](DECISIONS.md#d12--production-deployment-requires-explicit-release-authorization). Only these project pages and their release records are in scope. The linked build passed all 176 checks and both previews at six widths. Compare the live baseline, back up the site and route manifest and verify both public pages under [D18](DECISIONS.md#d18--openalong-release-history) after deployment. Deployment and public checks are pending.
 
 ## OpenAlong release history — 2026-12-25
 

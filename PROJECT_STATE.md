@@ -1,10 +1,10 @@
 # Project State — Personal Homepage
 
-Last updated: 2026-12-26
+Last updated: 2026-12-28
 
-## OpenAlong 0.5.0 · Site preview pending approval
+## OpenAlong 0.5.0 · Revised bilingual preview
 
-OpenAlong issued signed release 0.5.0 on December 26 UTC. Both AI Practice pages passed local preview checks. The personal site update still needs separate approval and live verification. See the [handoff](docs/HANDOFF.md#openalong-050-site-preview).
+The [revised preview](docs/HANDOFF.md#openalong-050-site-preview) lists the hosted release and directs readers to GitHub for separate public source releases. It covers the December 26 release, later updates on the same version, owner-only GitHub and Feishu trials, and the limits of personal rule sync. Both live pages still show 0.3.12. Henson approved the site push and deployment after final checks. The public source commit has been verified. The linked preview passed. Deployment and live verification are pending.
 
 ## OpenAlong release history published — 2026-12-25
 

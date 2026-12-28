@@ -3,12 +3,12 @@ key: openalong
 lang: en
 title: OpenAlong
 date: 2026-12-25
-updated: 2026-12-26
+updated: 2026-12-28
 oneLiner: "Switch AI assistants and pick up where you left off. Follow OpenAlong from the first public source release to the latest update."
 tag: Personal platform · Release history
 featured: true
 repo: https://github.com/hensonzyw-git/OpenAlong
-facts: "Hosted version 0.5.0 · In development · Separate self-hosted releases for noncommercial use"
+facts: "Hosted version 0.5.0 · Self-hosted source is for noncommercial use and ships separately on GitHub"
 did: "I built a platform that lets AI assistants share the preferences, project history and tools I choose to give them."
 how: "Assistants connect over MCP. I manage access to projects, memories and services in the console and can disconnect individual assistants."
 value: "A new assistant can look up the plan I chose, explain why I picked it and compare it with what was delivered."
@@ -16,6 +16,12 @@ cardImage: /ai/openalong/cover.svg
 cardImageMode: cover
 hasDetail: true
 ---
+
+## Recent progress
+
+On the same Mac, I asked Codex and ChatGPT on the web to look up the same GitHub issue. I then asked each assistant to find a Feishu document and read a specific paragraph. I didn’t have to authorize either service again when I switched assistants. For now, I’m the only person testing these two read-only connections on the hosted service.
+
+Switching computers is a separate test. If I change a personal rule on one Mac and shut it down, will the other Mac use it in the very first conversation? I haven’t been able to verify that yet.
 
 ## Release history
 
@@ -27,16 +33,24 @@ Dates are in UTC. Version 0.1.0 marks the first public release of the self-hoste
 </thead>
 <tbody>
 <tr>
-<th scope="row">0.5.0<time datetime="2026-12-26">2026-12-26</time></th>
+<th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/667ac6a4d88aed9a7a6971f0af77d006ad558fee">0.5.0</a><time datetime="2026-12-26">2026-12-26</time></th>
 <td>
 
-**Sync personal rules in Codex for Mac**
+**Signed December 26 (UTC) · Personal rules in Codex for Mac**
 
-In 0.5.0, only the OpenAlong instance owner can try rule sync. For example, I might ask Codex to start each financial analysis by stating the reporting period and currency. I can keep that rule on one Mac or approve sharing it across my account.
+- **Choose what to share.** One rule I’d like to use is to start every financial analysis with the reporting period and currency. I can keep it on one Mac or share it with compatible devices I authorize for sync on my account, now or later. Only the instance owner can try this feature.
+- **Review the changes first.** The preview checks for updates in new sessions. Each Mac needs my approval before changing the global rules file that Codex reads. Choosing Later leaves the file untouched.
+- **Conflicts and interruptions.** If both copies have changed, I can compare them before choosing which to keep. If publishing is interrupted, OpenAlong checks the original receipt before trying to write the file or publish again.
+- **Updating the hooks.** A change to the startup reminder in the December 26 package required a manual update and a fresh review of the separate Hook 1.0.2 component.
+- **Lower peak memory use.** The OpenAlong server now avoids parsing the same data repeatedly during reads and writes. Peak memory use fell in tests under the same load.
 
-- **Authorize each device.** On the same account, I can let a device receive rules only or also propose changes for publication. When I approve sharing, the rule covers all compatible Codex devices I authorize for sync, now or in the future.
-- **Check automatically, apply by choice.** Codex checks for updates as soon as I enable sync and before work begins in each new session. It shows what would change in the local file. Choosing Apply writes the change. Choosing Later keeps the original text.
-- **Update the existing OpenAlong plugin.** The reminder at the start of a session has changed. Even with automatic updates enabled, install this update manually and review Hook 1.0.2 again in Codex. Sync stays off until you enable it.
+**Later updates to the hosted service · Still on 0.5.0**
+
+- **Manage connections.** The console shows connection status, allowed actions and which resources I’ve authorized assistants to use. I can disconnect a service here. Assistants on the same account can reuse existing service permissions while they remain valid.
+- **GitHub and Feishu.** Both presets are read-only and limited to my own trial. I can check the title and status of a GitHub issue, search Feishu documents by title and follow a link to read a specific paragraph.
+- **One plugin for web and desktop.** The [setup guide](https://openalong.com/install) explains how ChatGPT on the web and Codex for Mac use the same OpenAlong account connection. There’s no extra plugin to install. Local checks in Codex still require my review and approval of the hooks.
+- **Approval prompts.** For changes that need approval, I first approve sending the request and then confirm execution. If I can’t do that in the conversation, the prompt tells me to keep the original task ID and return to the approval page.
+- **Existing permissions stay in place.** The server allows devices already authorized to receive personal rules to check the version without a separate pairing step. Existing sign-ins gain no new permissions automatically. I still need to verify that changes made on either Mac take effect on the other.
 
 </td>
 </tr>

@@ -1,8 +1,12 @@
 # Project Log — Personal Homepage
 
+## 2026-12-28 — Revised the OpenAlong preview
+
+Updated both AI Practice pages from the 0.5.0 preview. The pages point to GitHub for the independently published source and distinguish the current setup instructions from the December 26 package update, explain what the two clients can share, and retain the cross-device limitation. Checked the hosted manifest, setup page, public source version and both existing live project pages. Local build produced 57 pages. All 176 acceptance checks passed. Following feedback on the first preview, the 0.5.0 row now distinguishes five original changes from five subsequent hosted updates. Chrome rendered 15 releases and 61 notes in each language at 320, 390, 600, 601, 860 and 1280 px without horizontal overflow. Both plain and linked version labels fit at every width. The first layout test used a temporary link. The [public commit](https://github.com/hensonzyw-git/OpenAlong/commit/667ac6a4d88aed9a7a6971f0af77d006ad558fee) now declares 0.5.0 and is linked from the new row in both languages. Henson approved the push and site deployment after final verification. This approval covers the reviewed OpenAlong project update and a verified public source link. The linked preview passed all 176 checks at the same six widths. Removing the new source link leaves both pages byte-for-byte identical to the reviewed preview and preserves all 14 previous rows.
+
 ## 2026-12-26 — Previewed the OpenAlong 0.5.0 site update
 
-The bilingual pages reflect the signed December 26 UTC release and describe the owner-only trial. Local build from site baseline `9d4cc6f` produced 57 pages and passed 176 of 176 checks. Both languages showed 15 versions and 54 notes without horizontal overflow in Chrome at 320, 390, 600, 601, 860 and 1280 px. Site deployment awaits separate approval.
+The bilingual pages reflect the signed December 26 UTC release and describe the owner-only trial. Local build from site baseline `9d4cc6f` produced 57 pages and passed 176 of 176 checks. Both languages showed 15 versions and 54 notes without horizontal overflow in Chrome at 320, 390, 600, 601, 860 and 1280 px. At that point, the site preview still required separate approval.
 
 ## 2026-12-25 — Synced OpenAlong 0.3.12
 
