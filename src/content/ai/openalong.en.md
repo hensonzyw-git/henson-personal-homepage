@@ -3,12 +3,12 @@ key: openalong
 lang: en
 title: OpenAlong
 date: 2026-12-25
-updated: 2026-12-28
+updated: 2026-12-29
 oneLiner: "Switch AI assistants and pick up where you left off. Follow OpenAlong from the first public source release to the latest update."
 tag: Personal platform · Release history
 featured: true
 repo: https://github.com/hensonzyw-git/OpenAlong
-facts: "Hosted version 0.5.1 · Self-hosted source is for noncommercial use and ships separately on GitHub"
+facts: "Hosted version 0.5.2 · Self-hosted source is for noncommercial use and ships separately on GitHub"
 did: "I built a platform that lets AI assistants share the preferences, project history and tools I choose to give them."
 how: "Assistants connect over MCP. I manage access to projects, memories and services in the console and can disconnect individual assistants."
 value: "A new assistant can look up the plan I chose, explain why I picked it and compare it with what was delivered."
@@ -19,11 +19,11 @@ hasDetail: true
 
 ## Recent progress
 
-In 0.5.1, I separated asking for access from granting it. Suppose an assistant can read a project and I ask it to record a decision. On a compatible client it can request the missing permission through the existing plugin. It can add the entry only after I approve it on the OAuth page. I verified the write and readback locally. I still need to test the full flow in ChatGPT on the web and Codex for Mac.
+I want to write a preference once and keep using it when I switch assistants. For example, I prefer Markdown for documents, but a project may need a different format. In the 0.5.2 desktop trial, I can review which preferences to share and choose the assistants on each computer that should follow my updates.
 
 On the same Mac, I asked Codex and ChatGPT on the web to look up the same GitHub issue. I then asked each assistant to find a Feishu document and read a specific paragraph. I didn’t have to authorize either service again when I switched assistants. For now, I’m the only person testing these two read-only connections on the hosted service.
 
-Switching computers is a separate test. If I change a personal rule on one Mac and shut it down, will the other Mac use it in the very first conversation? I haven’t been able to verify that yet.
+I still need to check the first conversation on a second Mac. Even when the file contains the latest rules, I want to see whether the assistant uses them without a reminder.
 
 ## Release history
 
@@ -34,6 +34,17 @@ Dates are in UTC. Version 0.1.0 marks the first public release of the self-hoste
 <tr><th scope="col">Version / Date</th><th scope="col">What changed</th></tr>
 </thead>
 <tbody>
+<tr>
+<th scope="row">0.5.2<time datetime="2026-12-29">2026-12-29</time></th>
+<td>
+
+- **Multiline rules.** I can group preferences with headings, lists and blank lines. The limit is 16,384 UTF-8 bytes after normalizing line endings. The preview shows the changes and byte count. If I go over the limit, the original stays intact and I see how many bytes to remove.
+- **Follow on this device.** I review the file and the apps that share it before opting in. When I publish a new version, the selected assistants replace just the personal section the next time I use them. Other text stays intact. Local edits to that section stop the update, and I can pause at any time.
+- **Connect third-party services.** I can add a third-party remote MCP server in the console and grant or revoke access to each read-only tool individually.
+- **Upgrade.** Update the existing plugin on each computer. Earlier permissions and single-line versions carry over. The host may still ask for file access. Older clients need an update to read the new format.
+
+</td>
+</tr>
 <tr>
 <th scope="row"><a href="https://github.com/hensonzyw-git/OpenAlong/commit/5a65f246ba634e41cfb0000a21e6999665e82aa6">0.5.1</a><time datetime="2026-12-28">2026-12-28</time></th>
 <td>
