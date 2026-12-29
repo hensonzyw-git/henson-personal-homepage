@@ -1,5 +1,11 @@
 # Handoff — Personal Homepage
 
+## OpenAlong 0.5.2 published — 2026-12-29
+
+The [hosted release](https://openalong.com/downloads/release.json) is 0.5.2, sequence 16, issued December 29 UTC. Henson approved deployment after the bilingual preview. The [Chinese](https://zhuyawei.com/ai/openalong/) and [English](https://zhuyawei.com/en/ai/openalong/) pages from `9cb2647` cover per-device rule updates, multiline limits, plugin upgrades and individual read permissions for third-party MCP services. Each page retains all previous entries and has 17 versions and 68 notes. Keep the original publication date. Add a source link to the existing row only after the corresponding public revision is available and verified.
+
+Both builds passed 176 checks. Both languages fit at 320, 390, 768 and 1280 pixels. All nine deployment checks returned HTTP 200. Both public pages matched the previews byte for byte. The static file comparison found no differences after deployment. The optional knowledge base mirror skipped its missing local directory.
+
 ## OpenAlong 0.5.1 published — 2026-12-28
 
 The [0.5.1 update](releases/2026-12-28-openalong-051.md) is live in both languages. Each page contains 16 versions, 15 linked releases and 64 notes. Keep the release dates in UTC and the original page date unchanged. Future releases follow D18 and need their own deployment approval. The local knowledge base mirror remains unavailable at the configured location.
