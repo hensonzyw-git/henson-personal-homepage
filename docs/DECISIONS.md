@@ -44,9 +44,11 @@ Production deploys log in as the non-root `henson-admin` (no root SSH login) and
 
 Blog frontmatter may provide an ordered `related` list of entry keys when an author has a stronger semantic match than simple recency. The detail page resolves those keys in the active language and preserves the declared order. Entries without an explicit list retain the strict same-category, newest-first fallback; the site never fills empty slots with unrelated posts merely to populate the section.
 
-## D12 — Production Deployment Requires Explicit Release Authorization
+## D12 — Article Publication Requires Explicit Release Authorization
 
-For a new or materially revised public article, local build, acceptance checks, and zh/en preview are preparation steps only. The agent must report those results and wait for Henson's explicit authorization for that specific release before running `npm run deploy:ecs`. Editorial requests to check, translate, prepare, or publish content do not by themselves authorize production deployment. The live site may therefore temporarily remain on the last authorized revision while a local candidate is reviewed.
+Henson clarified the scope on 2026-12-30. For a new or materially revised public article, complete the local build, acceptance checks and bilingual preview, report the results, then wait for Henson’s approval before publishing the article.
+
+AI project version updates have standing approval for the personal site. Verify the release details, run the build and checks, preview both languages on desktop and mobile, then deploy directly and verify both live pages. Keep pending article changes out of that deployment.
 
 ## D13 — Editorial Tables Keep Native Layout
 
@@ -87,4 +89,4 @@ The whole `/wardrobe-admin` prefix uses the same analytics htpasswd file and rea
 
 On 2026-12-25 Henson required a matching update to the OpenAlong project in AI Practice for every official OpenAlong version, including patches. Update the Chinese and English project pages in the same release cycle. Include the current version, the UTC release date, detailed changes, any upgrade steps and a verified public source link when available. Keep one row per release and preserve older entries. A separate hook or plugin build number does not create an extra product release.
 
-Follow D12 for each site deployment. Record any pending approval or failed verification in the handoff. Confirm the version and notes on both public pages before marking the site update complete.
+Follow [D12](#d12--article-publication-requires-explicit-release-authorization) for AI project updates. Publish directly after verification and preview. Confirm the version and notes on both public pages before marking the update complete. Record any failed verification in the handoff.

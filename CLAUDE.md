@@ -61,18 +61,14 @@ commits never break on a machine/CI without it.
 
 ### OpenAlong release history
 
-For every official OpenAlong version, including patches, update both AI Practice project pages in the same release cycle. Follow [D18](docs/DECISIONS.md#d18--openalong-release-history) and the [handoff](docs/HANDOFF.md#openalong-release-history--2026-12-25). Apply the publication gate below and check both live pages before reporting the sync as complete.
+For every official OpenAlong version, including patches, update both AI Practice project pages in the same release cycle. Follow [D18](docs/DECISIONS.md#d18--openalong-release-history) and the [handoff](docs/HANDOFF.md#openalong-release-history--2026-12-25). Use the AI project release process below and verify both live pages before reporting the sync as complete.
 
 ### Publication gate
 
-For every new or materially revised public article, the required order is:
+Build locally, run `node test/ac-checks.mjs`, then run `npm run preview` and inspect the Chinese and English pages on desktop and mobile.
 
-1. Build locally and run `node test/ac-checks.mjs`.
-2. Start `npm run preview` and inspect the Chinese and English pages locally, including the mobile layout when content or layout could affect it.
-3. Report the local preview result and wait for Henson's explicit authorization for this specific release.
-4. Only after that authorization, run `npm run deploy:ecs` and verify the live URLs.
-
-Do not infer deployment authorization from requests to check, prepare, translate, or publish content. “Publish” in an editorial context means prepare and preview unless Henson separately authorizes the production deployment. Never run `npm run deploy:ecs` before the explicit authorization.
+- **AI project version updates.** Henson has authorized the corresponding personal site updates for all AI projects, including patches. Once the release details are verified and checks and previews pass, run `npm run deploy:ecs` directly. Verify both live pages. No separate confirmation is needed for each version.
+- **Articles.** For a new or materially revised public article, report the preview and wait for Henson’s explicit approval of that article before deploying it. A request to prepare or translate an article does not authorize publication. If a build includes a pending article, keep it out of the project update until Henson approves it.
 
 There is no linter/formatter or third-party test runner configured. The public-site acceptance gate is
 `test/ac-checks.mjs`, which asserts against built HTML in `dist/`. Analytics changes additionally run

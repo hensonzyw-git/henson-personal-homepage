@@ -1,5 +1,15 @@
 # Project Log — Personal Homepage
 
+## 2026-12-30 — Published OpenAlong 0.5.5 and clarified the publication rule
+
+Henson approved the bilingual preview before deployment. Site commit `aa52613` passed 176 checks. The first deployment check stopped on the Chinese project page after seven successful requests. A separate read confirmed both live pages match the previews byte for byte. All nine URL checks returned 200 on recheck, the plain text index used UTF-8, and the static content comparison was clean. The optional knowledge base mirror skipped its missing local directory.
+
+Henson clarified that AI project version updates can go live directly after checks and previews. Article publication still requires approval. Updated D12, D18 and both agent instruction files.
+
+## 2026-12-30 — Previewed OpenAlong 0.5.5 locally
+
+Prepared the Chinese and English project pages from site commit `3ee93a5`. The 19 earlier release rows remain byte for byte identical. Astro built 57 pages. All 176 checks passed. Chrome displayed 20 rows and 78 notes in both languages without overflow at 320, 390, 600, 601, 768, 860 and 1280 pixels. Only the two project pages changed in the static output. The proposed UTC date awaits the official release. Site deployment is pending separate approval.
+
 ## 2026-12-30 — Published OpenAlong 0.5.3 and 0.5.4 in both languages
 
 Henson approved the final preview before deployment. Site commit `f69722a` passed all 176 build checks again. The two production pages match the preview and the static content comparison is clean. Nine endpoints returned 200 and the plain text index uses UTF-8. The optional knowledge base mirror skipped its missing local directory. The site reflects the hosted release. Public source history has its own release schedule.

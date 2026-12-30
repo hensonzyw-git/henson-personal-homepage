@@ -2,6 +2,12 @@
 
 Last updated: 2026-12-30
 
+## OpenAlong 0.5.5 live — 2026-12-30
+
+The [Chinese](https://zhuyawei.com/ai/openalong/) and [English](https://zhuyawei.com/en/ai/openalong/) project pages match the approved preview at `aa52613`. The signed hosted release confirms 0.5.5, sequence 19, on December 30 UTC. Both pages have 20 versions and 78 notes. Keep the new version unlinked until a matching public source revision is verified.
+
+Henson gave standing approval for AI project version updates on the personal site. After a verified release, run the build, tests and bilingual previews, then deploy and verify directly. Ask for approval when publishing articles. See [D12 and D18](docs/DECISIONS.md).
+
 ## OpenAlong 0.5.4 live — 2026-12-30
 
 Henson approved the [Chinese](https://zhuyawei.com/ai/openalong/) and [English](https://zhuyawei.com/en/ai/openalong/) site release after the final preview. Site commit `f69722a` includes both 0.5.3 and 0.5.4. The hosted release manifest confirms 0.5.4, sequence 18 and December 30 UTC. Keep both rows unlinked until a matching public source revision is verified.
