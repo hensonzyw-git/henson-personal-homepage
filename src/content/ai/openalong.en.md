@@ -8,7 +8,7 @@ oneLiner: "Switch AI assistants and pick up where you left off. Follow OpenAlong
 tag: Personal platform · Release history
 featured: true
 repo: https://github.com/hensonzyw-git/OpenAlong
-facts: "Hosted version 0.5.5 · Self-hosted source is for noncommercial use and ships separately on GitHub"
+facts: "Hosted version 0.5.6 · Self-hosted source is for noncommercial use and ships separately on GitHub"
 did: "I built a platform that lets AI assistants share the preferences, project history and tools I choose to give them."
 how: "Assistants connect over MCP. I manage access to projects, memories and services in the console and can disconnect individual assistants."
 value: "A new assistant can look up the plan I chose, explain why I picked it and compare it with what was delivered."
@@ -18,6 +18,8 @@ hasDetail: true
 ---
 
 ## Recent progress
+
+When Grok Build is connected on two Macs, the same app name appears twice on the authorization screen. Which one should I pick? In 0.5.6 I can call one connection “Study Mac” and the other “Travel laptop.” Both names appear with their short IDs the next time I authorize a connection.
 
 I already had OpenAlong on my Mac, but Codex timed out checking for it. The installer was waiting for the cloud plugin catalog just to find out what I had installed locally. Version 0.5.5 checks each plugin marketplace registered on my Mac.
 
@@ -38,6 +40,17 @@ Dates are in UTC. Version 0.1.0 marks the first public release of the self-hoste
 <tr><th scope="col">Version / Date</th><th scope="col">What changed</th></tr>
 </thead>
 <tbody>
+<tr>
+<th scope="row">0.5.6<time datetime="2026-12-30">2026-12-30</time></th>
+<td>
+
+- **Name any connection.** Under Agent connections in the console, choose Edit name to save or clear a display name. Search by name or short ID. Devices that share a connection also share its name.
+- **Rename the current connection in chat.** An assistant signed in with OAuth can show the current name, short ID and proposed name, then save it after I confirm. I manage names for key-based connections in the console. A name neither verifies the device nor changes its permissions.
+- **Reuse the Codex Mac desktop sign-in.** The bundled skill now follows the same instructions as the website. Wait for the desktop tools to load, check the same credential store the app uses and start authorization only when the app confirms I’m signed out. This helps prevent an invalid-token error after signing in.
+- **Update an existing installation.** I can rename an active connection in the console right away. To use the new skill, I review and confirm the update in the original app, then check the version in a new conversation. Hook trust still needs separate confirmation.
+
+</td>
+</tr>
 <tr>
 <th scope="row">0.5.5<time datetime="2026-12-30">2026-12-30</time></th>
 <td>
