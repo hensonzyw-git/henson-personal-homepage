@@ -8,7 +8,7 @@ oneLiner: "Switch AI assistants and pick up where you left off. Follow OpenAlong
 tag: Personal platform · Release history
 featured: true
 repo: https://github.com/hensonzyw-git/OpenAlong
-facts: "Hosted version 0.5.4 · Self-hosted source is for noncommercial use and ships separately on GitHub"
+facts: "Hosted version 0.5.5 · Self-hosted source is for noncommercial use and ships separately on GitHub"
 did: "I built a platform that lets AI assistants share the preferences, project history and tools I choose to give them."
 how: "Assistants connect over MCP. I manage access to projects, memories and services in the console and can disconnect individual assistants."
 value: "A new assistant can look up the plan I chose, explain why I picked it and compare it with what was delivered."
@@ -18,6 +18,8 @@ hasDetail: true
 ---
 
 ## Recent progress
+
+I already had OpenAlong on my Mac, but Codex timed out checking for it. The installer was waiting for the cloud plugin catalog just to find out what I had installed locally. Version 0.5.5 checks each plugin marketplace registered on my Mac.
 
 In one of my three tests with 0.5.3, Codex registered the plugin but failed to list its MCP servers. Running setup again left me stuck. With 0.5.4, all three fresh Codex Mac profiles downloaded and installed the plugin from the official site. A second run reused it each time. I still need to test authorization, hook trust and a real tool call on a Mac that has never had OpenAlong installed.
 
@@ -36,6 +38,16 @@ Dates are in UTC. Version 0.1.0 marks the first public release of the self-hoste
 <tr><th scope="col">Version / Date</th><th scope="col">What changed</th></tr>
 </thead>
 <tbody>
+<tr>
+<th scope="row">0.5.5<time datetime="2026-12-30">2026-12-30</time></th>
+<td>
+
+- **Keep going when the cloud catalog is down.** On Codex Mac, I can install OpenAlong, check its status, repair it and check for updates without waiting for the cloud plugin catalog. I still need a connection to download the package, fetch the signed manifest and sign in to OpenAlong.
+- **Check for conflicts on this Mac.** An old entry in my account no longer gets in the way. Setup stops without changing my installation if it finds a plugin or a manually added MCP server with the same name, duplicate tools or hooks, or a local marketplace it cannot read. It leaves disabled and removed plugins alone.
+- **Check which version is running.** If setup stops after registering 0.5.3, 0.5.4 or 0.5.5, I can paste the prompt from the website again to finish checking that version. Older installations do not upgrade automatically. After approving an update, I check in a new session that the installed and running versions both say 0.5.5. I still choose which hooks to trust.
+
+</td>
+</tr>
 <tr>
 <th scope="row">0.5.4<time datetime="2026-12-30">2026-12-30</time></th>
 <td>
