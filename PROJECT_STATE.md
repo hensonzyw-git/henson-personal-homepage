@@ -1,6 +1,12 @@
 # Project State — Personal Homepage
 
-Last updated: 2026-12-28
+Last updated: 2026-12-30
+
+## OpenAlong 0.5.4 live — 2026-12-30
+
+Henson approved the [Chinese](https://zhuyawei.com/ai/openalong/) and [English](https://zhuyawei.com/en/ai/openalong/) site release after the final preview. Site commit `f69722a` includes both 0.5.3 and 0.5.4. The hosted release manifest confirms 0.5.4, sequence 18 and December 30 UTC. Keep both rows unlinked until a matching public source revision is verified.
+
+The live pages match the preview byte for byte. Both contain 19 versions and 75 notes. All nine URL checks returned 200. The static content comparison found no difference. See the [handoff](docs/HANDOFF.md) for details.
 
 ## OpenAlong 0.5.1 published — 2026-12-28
 

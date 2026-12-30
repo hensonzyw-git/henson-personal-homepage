@@ -1,5 +1,21 @@
 # Project Log — Personal Homepage
 
+## 2026-12-30 — Published OpenAlong 0.5.3 and 0.5.4 in both languages
+
+Henson approved the final preview before deployment. Site commit `f69722a` passed all 176 build checks again. The two production pages match the preview and the static content comparison is clean. Nine endpoints returned 200 and the plain text index uses UTF-8. The optional knowledge base mirror skipped its missing local directory. The site reflects the hosted release. Public source history has its own release schedule.
+
+## 2026-12-30 — Verified the final OpenAlong 0.5.4 site preview
+
+Checked the signed hosted release, sequence 18, UTC date and three isolated Codex install and reuse results. Updated both language pages with recovery instructions and the limits of the trial. All 18 earlier history rows remain unchanged from the 0.5.3 preview. The final build passed 176 checks. Chrome showed all 19 rows and 75 notes without overflow in both languages at seven widths from 320 to 1280 pixels. Approval for site deployment is pending.
+
+## 2026-12-30 — Previewed the proposed OpenAlong 0.5.4 changes
+
+Started a separate local preview from site commit `b56285e`. Both pages preserve the 18 previous rows from the 0.5.3 draft byte for byte. The three proposed notes cover resuming the original setup check, allowing 30 seconds per local MCP listing and preserving the registered version. Astro built 57 pages and passed 176 checks. Both layouts showed 19 rows and 75 notes without horizontal overflow in Chrome at 320, 390, 600, 601, 768, 860 and 1280 pixels. This check covered the site preview only.
+
+## 2026-12-30 — Previewed OpenAlong 0.5.3
+
+Prepared a local preview from `b56285e` for the bilingual AI Practice pages. Verified release 0.5.3, sequence 17 and December 30 UTC. The progress section records three downloads, two completed installations and one failed MCP check in temporary Codex profiles. Four notes cover Codex Mac setup, the six permission choices, installer time limits in Codex Mac, Antigravity and Grok Build, and review of upgrades and hook trust. Both pages retain the previous 17 release rows unchanged. The local build produced 57 pages and passed all 176 checks. Chrome showed 18 releases and 72 notes per language without horizontal overflow at 320, 390, 600, 601, 768, 860 and 1280 pixels. No public deployment or live verification took place.
+
 ## 2026-12-28 — Published OpenAlong 0.5.1
 
 After Henson approved the preview, we verified the public source, added both links, checked both layouts again and deployed site commit `b31a292`. Only two pages changed. Both match their [release preview](releases/2026-12-28-openalong-051.md) byte for byte.

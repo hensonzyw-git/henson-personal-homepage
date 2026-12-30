@@ -1,5 +1,11 @@
 # Handoff — Personal Homepage
 
+## OpenAlong 0.5.4 live — 2026-12-30
+
+Henson approved the [Chinese](https://zhuyawei.com/ai/openalong/) and [English](https://zhuyawei.com/en/ai/openalong/) site release after the final preview. Site commit `f69722a` includes both 0.5.3 and 0.5.4. The hosted release manifest confirms 0.5.4, sequence 18 and December 30 UTC. Keep both rows unlinked until a matching public source revision is verified.
+
+The live pages match the preview byte for byte. Both contain 19 versions and 75 notes. All nine URL checks returned 200. The static content comparison found no difference. See the [project log](PROJECT_LOG.md) for details.
+
 ## OpenAlong 0.5.2 published — 2026-12-29
 
 The [hosted release](https://openalong.com/downloads/release.json) is 0.5.2, sequence 16, issued December 29 UTC. Henson approved deployment after the bilingual preview. The [Chinese](https://zhuyawei.com/ai/openalong/) and [English](https://zhuyawei.com/en/ai/openalong/) pages from `9cb2647` cover per-device rule updates, multiline limits, plugin upgrades and individual read permissions for third-party MCP services. Each page retains all previous entries and has 17 versions and 68 notes. Keep the original publication date. Add a source link to the existing row only after the corresponding public revision is available and verified.
