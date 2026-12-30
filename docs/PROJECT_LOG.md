@@ -1,5 +1,9 @@
 # Project Log — Personal Homepage
 
+## 2026-12-30 — Published OpenAlong 0.5.6
+
+Site commit `f471164` shipped the [Chinese](https://zhuyawei.com/ai/openalong/) and [English](https://zhuyawei.com/en/ai/openalong/) entries for [OpenAlong 0.5.6](https://openalong.com/downloads/release.json). The update covers Console naming, interactive OAuth confirmation, Codex Mac sign-in and existing installations. Both production pages match the preview at 390 and 1300 pixels, including all 21 versions, 82 notes and existing links. The build and 176 checks passed. Leave 0.5.6 unlinked until a matching public source revision is verified. No articles changed.
+
 ## 2026-12-30 — Published OpenAlong 0.5.5 and clarified the publication rule
 
 Henson approved the bilingual preview before deployment. Site commit `aa52613` passed 176 checks. The first deployment check stopped on the Chinese project page after seven successful requests. A separate read confirmed both live pages match the previews byte for byte. All nine URL checks returned 200 on recheck, the plain text index used UTF-8, and the static content comparison was clean. The optional knowledge base mirror skipped its missing local directory.

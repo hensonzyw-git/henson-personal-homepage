@@ -1,5 +1,9 @@
 # Handoff — Personal Homepage
 
+## OpenAlong 0.5.6 live — 2026-12-30
+
+Site commit `f471164` shipped the [Chinese](https://zhuyawei.com/ai/openalong/) and [English](https://zhuyawei.com/en/ai/openalong/) entries for [OpenAlong 0.5.6](https://openalong.com/downloads/release.json). The update covers Console naming, interactive OAuth confirmation, Codex Mac sign-in and existing installations. Both production pages match the preview at 390 and 1300 pixels, including all 21 versions, 82 notes and existing links. The build and 176 checks passed. Leave 0.5.6 unlinked until a matching public source revision is verified. No articles changed.
+
 ## OpenAlong 0.5.5 live — 2026-12-30
 
 The [Chinese](https://zhuyawei.com/ai/openalong/) and [English](https://zhuyawei.com/en/ai/openalong/) project pages match the approved preview at `aa52613`. The signed hosted release confirms 0.5.5, sequence 19, on December 30 UTC. Both pages have 20 versions and 78 notes. Keep the new version unlinked until a matching public source revision is verified.
