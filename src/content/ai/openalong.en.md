@@ -3,12 +3,12 @@ key: openalong
 lang: en
 title: OpenAlong
 date: 2026-12-25
-updated: 2026-12-29
+updated: 2026-12-30
 oneLiner: "Switch AI assistants and pick up where you left off. Follow OpenAlong from the first public source release to the latest update."
 tag: Personal platform · Release history
 featured: true
 repo: https://github.com/hensonzyw-git/OpenAlong
-facts: "Hosted version 0.5.2 · Self-hosted source is for noncommercial use and ships separately on GitHub"
+facts: "Hosted version 0.5.4 · Self-hosted source is for noncommercial use and ships separately on GitHub"
 did: "I built a platform that lets AI assistants share the preferences, project history and tools I choose to give them."
 how: "Assistants connect over MCP. I manage access to projects, memories and services in the console and can disconnect individual assistants."
 value: "A new assistant can look up the plan I chose, explain why I picked it and compare it with what was delivered."
@@ -18,6 +18,8 @@ hasDetail: true
 ---
 
 ## Recent progress
+
+In one of my three tests with 0.5.3, Codex registered the plugin but failed to list its MCP servers. Running setup again left me stuck. With 0.5.4, all three fresh Codex Mac profiles downloaded and installed the plugin from the official site. A second run reused it each time. I still need to test authorization, hook trust and a real tool call on a Mac that has never had OpenAlong installed.
 
 I want to write a preference once and keep using it when I switch assistants. For example, I prefer Markdown for documents, but a project may need a different format. In the 0.5.2 desktop trial, I can review which preferences to share and choose the assistants on each computer that should follow my updates.
 
@@ -34,6 +36,27 @@ Dates are in UTC. Version 0.1.0 marks the first public release of the self-hoste
 <tr><th scope="col">Version / Date</th><th scope="col">What changed</th></tr>
 </thead>
 <tbody>
+<tr>
+<th scope="row">0.5.4<time datetime="2026-12-30">2026-12-30</time></th>
+<td>
+
+- **Resume with the same prompt.** If the first check in Codex Mac stops after registration, paste the original setup prompt again. The new installer verifies what Codex already installed. There is no need to uninstall the plugin, add an MCP server manually or repeat registration.
+- **Allow more time for local checks.** During setup and recovery, Codex can take up to 30 seconds to list MCP servers, up from 5. The total limit stays at 3 minutes. Errors distinguish a timeout, a launch failure, a command error and a configuration conflict. Command failures also show whether Codex registered the plugin.
+- **Keep the installed version.** Recovery checks the source, signature, version, files, cache and enabled status of 0.5.3 or 0.5.4. It stops if files are missing, the plugin is disabled or a manually added MCP server has the same name. It preserves my version and update preferences. I still choose which hooks to trust.
+
+</td>
+</tr>
+<tr>
+<th scope="row">0.5.3<time datetime="2026-12-30">2026-12-30</time></th>
+<td>
+
+- **Install the Codex Mac plugin.** I paste the prompt from the OpenAlong website into Codex. On a first install, Codex downloads the installer and verifies the signed package. It sets up the MCP connection, a skill and three hooks together. I authorize Codex separately and decide whether to trust the hooks. Codex reuses a working plugin from the same source and leaves disabled plugins alone.
+- **Choose permissions.** The six permissions OpenAlong advertises match the six the client requests on first connection. Selecting all six used to fail when obsolete names appeared in the list. I can still decline optional permissions. Existing connections gain no new access automatically.
+- **Install on slower networks.** When installing or restoring missing files, Codex Mac, Antigravity and Grok Build now allow up to 30 seconds for each network wait, up from 3 seconds. The overall installation limit rises from 55 seconds to 3 minutes. Session startup, hooks and background update checks keep their existing limits.
+- **Upgrade.** Get the latest installer from the OpenAlong website. For now, Codex only notifies me of updates. I decide when to install them. I still review permission and hook changes before updating and confirm trust when the client asks.
+
+</td>
+</tr>
 <tr>
 <th scope="row">0.5.2<time datetime="2026-12-29">2026-12-29</time></th>
 <td>
